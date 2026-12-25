@@ -1,0 +1,9 @@
+config/targets.local.yaml
+.git
+.env
+.venv
+**/*.key
+**/*.pem
+frontend/node_modules
+results
+**/__pycache__

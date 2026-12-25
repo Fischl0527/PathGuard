@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-19T14:32:12.180271+00:00",
+  "deployment_seconds": 12.049,
+  "nodes": [
+    {
+      "name": "pg5r-edge",
+      "network": "none",
+      "published": false,
+      "id": "84bb1bf8e9b7",
+      "interfaces": [
+        "lo",
+        "eth_pub",
+        "eth_int",
+        "eth_adm",
+        "eth_srv"
+      ]
+    },
+    {
+      "name": "pg5r-origin",
+      "network": "none",
+      "published": false,
+      "id": "868eed69fd30",
+      "interfaces": [
+        "lo",
+        "eth0"
+      ]
+    },
+    {
+      "name": "pg5r-client-pub",
+      "network": "none",
+      "published": false,
+      "id": "c9ad3ea5007f",
+      "interfaces": [
+        "lo",
+        "eth0"
+      ]
+    },
+    {
+      "name": "pg5r-client-int",
+      "network": "none",
+      "published": false,
+      "id": "4da0b5a9e639",
+      "interfaces": [
+        "lo",
+        "eth0"
+      ]
+    },
+    {
+      "name": "pg5r-client-adm",
+      "network": "none",
+      "published": false,
+      "id": "9be6673fb4de",
+      "interfaces": [
+        "lo",
+        "eth0"
+      ]
+    }
+  ],
+  "nginx": "nginx version: nginx/1.24.0 (Ubuntu)"
+}

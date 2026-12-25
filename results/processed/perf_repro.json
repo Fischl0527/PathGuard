@@ -1,0 +1,253 @@
+{
+  "lab_up_sec": 4.02,
+  "repro_3_scenarios_sec": 11.18,
+  "total_check_sec": 35.65,
+  "host_snapshot": {
+    "loadavg_1m_5m_15m": [
+      "0.77",
+      "0.58",
+      "0.40"
+    ],
+    "mem_total": "8012388 kB",
+    "mem_available": "6476928 kB"
+  },
+  "container_stats_idle": [
+    {
+      "container": "pg-client-adm",
+      "cpu_perc": "0.00%",
+      "mem_usage": "488KiB / 96MiB",
+      "mem_perc": "0.50%",
+      "pids": 1
+    },
+    {
+      "container": "pg-client-int",
+      "cpu_perc": "0.00%",
+      "mem_usage": "424KiB / 96MiB",
+      "mem_perc": "0.43%",
+      "pids": 1
+    },
+    {
+      "container": "pg-client-pub",
+      "cpu_perc": "0.00%",
+      "mem_usage": "492KiB / 96MiB",
+      "mem_perc": "0.50%",
+      "pids": 1
+    },
+    {
+      "container": "pg-edge",
+      "cpu_perc": "0.00%",
+      "mem_usage": "2.133MiB / 192MiB",
+      "mem_perc": "1.11%",
+      "pids": 3
+    },
+    {
+      "container": "pg-origin",
+      "cpu_perc": "0.05%",
+      "mem_usage": "10.12MiB / 192MiB",
+      "mem_perc": "5.27%",
+      "pids": 6
+    },
+    {
+      "container": "pg-workbench",
+      "cpu_perc": "0.20%",
+      "mem_usage": "35.24MiB / 256MiB",
+      "mem_perc": "13.76%",
+      "pids": 2
+    }
+  ],
+  "container_stats_active": [
+    {
+      "container": "pg-client-adm",
+      "cpu_perc": "0.00%",
+      "mem_usage": "684KiB / 96MiB",
+      "mem_perc": "0.70%",
+      "pids": 1
+    },
+    {
+      "container": "pg-client-int",
+      "cpu_perc": "0.00%",
+      "mem_usage": "632KiB / 96MiB",
+      "mem_perc": "0.64%",
+      "pids": 1
+    },
+    {
+      "container": "pg-client-pub",
+      "cpu_perc": "0.00%",
+      "mem_usage": "688KiB / 96MiB",
+      "mem_perc": "0.70%",
+      "pids": 1
+    },
+    {
+      "container": "pg-edge",
+      "cpu_perc": "0.00%",
+      "mem_usage": "2.426MiB / 192MiB",
+      "mem_perc": "1.26%",
+      "pids": 3
+    },
+    {
+      "container": "pg-origin",
+      "cpu_perc": "0.04%",
+      "mem_usage": "10.26MiB / 192MiB",
+      "mem_perc": "5.34%",
+      "pids": 6
+    },
+    {
+      "container": "pg-workbench",
+      "cpu_perc": "0.21%",
+      "mem_usage": "35.24MiB / 256MiB",
+      "mem_perc": "13.76%",
+      "pids": 2
+    }
+  ],
+  "reproduction_checks": [
+    {
+      "scenario_id": "M01",
+      "consistent_with_frozen": true,
+      "current": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9722,
+        "compliance_lower_bound": 0.9722,
+        "leak_count": 1,
+        "leak_rate": 0.05,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.0556,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "frozen_ref": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9722,
+        "compliance_lower_bound": 0.9722,
+        "leak_count": 1,
+        "leak_rate": 0.05,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.0556,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      }
+    },
+    {
+      "scenario_id": "M17",
+      "consistent_with_frozen": true,
+      "current": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9167,
+        "compliance_lower_bound": 0.9167,
+        "leak_count": 3,
+        "leak_rate": 0.15,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.1667,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:admin",
+          "internal_client:direct_ip:admin",
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "frozen_ref": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9167,
+        "compliance_lower_bound": 0.9167,
+        "leak_count": 3,
+        "leak_rate": 0.15,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.1667,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:admin",
+          "internal_client:direct_ip:admin",
+          "public_client:direct_ip:admin"
+        ]
+      }
+    },
+    {
+      "scenario_id": "M37",
+      "consistent_with_frozen": true,
+      "current": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9722,
+        "compliance_lower_bound": 0.9722,
+        "leak_count": 1,
+        "leak_rate": 0.05,
+        "runtime_bypass_count": 1,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.0556,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "frozen_ref": {
+        "total_records": 36,
+        "valid_cases": 36,
+        "known_cases": 36,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9722,
+        "compliance_lower_bound": 0.9722,
+        "leak_count": 1,
+        "leak_rate": 0.05,
+        "runtime_bypass_count": 1,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 18,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.0556,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      }
+    }
+  ],
+  "all_repro_consistent": true
+}

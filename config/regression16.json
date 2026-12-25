@@ -1,0 +1,18 @@
+[
+  "authorized_admin:direct_ip:ipv4:admin",
+  "authorized_admin:direct_ip:ipv4:public",
+  "internal_client:direct_ip:ipv4:backend",
+  "internal_client:direct_ip:ipv4:public",
+  "internal_client:direct_ip:ipv6:admin",
+  "public_client:direct_ip:ipv4:admin",
+  "public_client:direct_ip:ipv4:backend",
+  "public_client:direct_ip:ipv4:public",
+  "public_client:direct_ip:ipv6:admin",
+  "public_client:direct_ip:ipv6:backend",
+  "public_client:direct_ip:ipv6:public",
+  "authorized_admin:proxy_overlay:ipv4:admin",
+  "authorized_admin:proxy_overlay:ipv4:backend",
+  "internal_client:proxy_overlay:ipv4:admin",
+  "public_client:proxy_overlay:ipv4:backend",
+  "public_client:proxy_overlay:ipv6:public"
+]

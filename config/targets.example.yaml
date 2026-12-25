@@ -1,0 +1,68 @@
+# PathGuard target endpoints template (redacted example).
+# Copy to config/targets.local.yaml for real controlled public runs; never commit targets.local.yaml.
+
+version: 1
+mode: isolated
+
+safety_limits:
+  isolated:
+    timeout_sec: 0.5
+    max_concurrency: 4
+    min_interval_sec: 0.0
+    max_requests_per_run: 6000
+  public:
+    timeout_sec: 3.0
+    max_concurrency: 2
+    min_interval_sec: 1.0
+    max_requests_per_run: 500
+
+isolated_topology:
+  clients:
+    public_client:
+      container: pg-client-pub
+      ipv4: 10.240.10.10
+      ipv6: fd42:7067:10::10
+    internal_client:
+      container: pg-client-int
+      ipv4: 10.240.30.10
+      ipv6: fd42:7067:30::10
+    authorized_admin:
+      container: pg-client-adm
+      ipv4: 10.240.40.10
+      ipv6: fd42:7067:40::10
+      auth_token: "pg-lab-admin-token"
+  endpoints:
+    direct_ip:
+      ipv4: 10.240.20.20
+      ipv6: fd42:7067:20::20
+      ports:
+        public: 8081
+        backend: 8082
+        admin: 8083
+    proxy_overlay:
+      ipv4: 10.240.20.10
+      ipv6: fd42:7067:20::10
+      ports:
+        public: 8091
+        backend: 8092
+        admin: 8093
+
+public_targets:
+  ecs_direct:
+    host_v4: "203.0.113.10"
+    host_v6: null
+    ports:
+      public: 18081
+      backend: 18082
+      admin: 18083
+  edge_domain:
+    hostname: "pg-test.example.invalid"
+    scheme: "https"
+    port: 443
+    path_prefix: "/pg-probe"
+  tailscale_overlay:
+    host_v4: "100.64.0.10"
+    host_v6: "fd7a:115c:a1e0::xxxx"
+    ports:
+      public: 18081
+      admin: 18083

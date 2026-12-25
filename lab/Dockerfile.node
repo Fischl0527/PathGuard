@@ -1,0 +1,18 @@
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    nftables \
+    iproute2 \
+    iputils-ping \
+    nginx \
+    python3 \
+    curl \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && mkdir -p /opt/pathguard /var/log/pathguard /etc/pathguard
+
+COPY mock_svc.py /opt/pathguard/mock_svc.py
+COPY probe_runner.py /opt/pathguard/probe_runner.py
+RUN chmod 755 /opt/pathguard/mock_svc.py /opt/pathguard/probe_runner.py

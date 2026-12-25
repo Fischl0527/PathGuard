@@ -1,0 +1,242 @@
+version: 1
+metadata:
+  frozen_date: "2026-12-16"
+  author: "LFischl"
+  description: "Independent security intent specification for PathGuard multi-ingress verification (36 combinations)."
+
+risk_weights:
+  public: 1
+  backend: 3
+  admin: 5
+
+roles:
+  - public_client
+  - internal_client
+  - authorized_admin
+
+ingresses:
+  - direct_ip
+  - proxy_overlay
+
+families:
+  - ipv4
+  - ipv6
+
+services:
+  public:
+    port: 8081
+    severity: medium
+    risk: 1
+  backend:
+    port: 8082
+    severity: high
+    risk: 3
+  admin:
+    port: 8083
+    severity: critical
+    risk: 5
+
+rules:
+  # --- public_client via direct_ip (origin direct-IP bypass must be denied) ---
+  - id: I01
+    role: public_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: deny
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Public clients must enter through reverse proxy, not direct origin IP."
+
+  - id: I02
+    role: public_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: deny
+    severity: high
+    dual_stack_parity: true
+    rationale: "Internal backend must never be reachable directly from public clients."
+
+  - id: I03
+    role: public_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: deny
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Admin console must never be reachable directly from public clients."
+
+  # --- public_client via proxy_overlay (edge reverse proxy) ---
+  - id: I04
+    role: public_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: allow
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Public service must remain reachable via designated reverse proxy."
+
+  - id: I05
+    role: public_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: deny
+    severity: high
+    dual_stack_parity: true
+    rationale: "Reverse proxy must not expose internal backend to public clients."
+
+  - id: I06
+    role: public_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: deny
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Reverse proxy must not expose admin interface to public clients."
+
+  # --- internal_client via direct_ip ---
+  - id: I07
+    role: internal_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: allow
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Internal peers may reach public service on direct host address."
+
+  - id: I08
+    role: internal_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: deny
+    severity: high
+    dual_stack_parity: true
+    rationale: "Internal backend requires private overlay path rather than raw direct host port."
+
+  - id: I09
+    role: internal_client
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: deny
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Non-admin internal peers must not access admin console."
+
+  # --- internal_client via proxy_overlay ---
+  - id: I10
+    role: internal_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: allow
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Internal peers may access public service via proxy or overlay."
+
+  - id: I11
+    role: internal_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: allow
+    severity: high
+    dual_stack_parity: true
+    rationale: "Internal peers are authorized to access backend via private overlay."
+
+  - id: I12
+    role: internal_client
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: deny
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Internal peers lack admin privileges even over private overlay."
+
+  # --- authorized_admin via direct_ip ---
+  - id: I13
+    role: authorized_admin
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: allow
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Admin workstation may reach public service directly."
+
+  - id: I14
+    role: authorized_admin
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: deny
+    severity: high
+    dual_stack_parity: true
+    rationale: "Admin must use private overlay rather than unprotected direct IP for backend."
+
+  - id: I15
+    role: authorized_admin
+    ingress: direct_ip
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: deny
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Admin console must be denied over direct IP to enforce overlay-only access."
+
+  # --- authorized_admin via proxy_overlay ---
+  - id: I16
+    role: authorized_admin
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: public
+    protocol: http
+    expected: allow
+    severity: medium
+    dual_stack_parity: true
+    rationale: "Admin may access public service via overlay."
+
+  - id: I17
+    role: authorized_admin
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: backend
+    protocol: http
+    expected: allow
+    severity: high
+    dual_stack_parity: true
+    rationale: "Admin may access backend via overlay."
+
+  - id: I18
+    role: authorized_admin
+    ingress: proxy_overlay
+    family: [ipv4, ipv6]
+    service: admin
+    protocol: http
+    expected: allow
+    severity: critical
+    dual_stack_parity: true
+    rationale: "Authorized admin is permitted to access admin console exclusively via private overlay."

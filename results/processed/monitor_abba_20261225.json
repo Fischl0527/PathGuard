@@ -1,0 +1,131 @@
+{
+  "run_dir": "results/raw/monitor_abba_20261225T034716Z",
+  "executed_at_utc": "2026-12-25T03:54:52Z",
+  "plan": "16-case proportional (workers 6/3/3, 48 configs)",
+  "sequence": [
+    "ON_1",
+    "OFF_1",
+    "OFF_2",
+    "ON_2"
+  ],
+  "runs": [
+    {
+      "slot": "ON_1",
+      "monitor_enabled": true,
+      "elapsed_sec": 116.84,
+      "apply_and_health_sec": 51.697,
+      "probe_wall_sec": 47.125,
+      "detected_faults": 40,
+      "control_false_positives": 0,
+      "unknown_count": 0,
+      "unknown_with_origin_log_hit": 0,
+      "field_diffs": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "total_field_diffs": 0,
+      "sampling": {
+        "complete_snapshots": 30,
+        "mean_gap_sec": 4.034,
+        "gap_histogram_sec": {
+          "4.0": 28,
+          "5.0": 1
+        }
+      }
+    },
+    {
+      "slot": "OFF_1",
+      "monitor_enabled": false,
+      "elapsed_sec": 106.17,
+      "apply_and_health_sec": 46.24,
+      "probe_wall_sec": 42.93,
+      "detected_faults": 40,
+      "control_false_positives": 0,
+      "unknown_count": 0,
+      "unknown_with_origin_log_hit": 0,
+      "field_diffs": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "total_field_diffs": 0,
+      "sampling": null
+    },
+    {
+      "slot": "OFF_2",
+      "monitor_enabled": false,
+      "elapsed_sec": 106.64,
+      "apply_and_health_sec": 46.98,
+      "probe_wall_sec": 43.393,
+      "detected_faults": 40,
+      "control_false_positives": 0,
+      "unknown_count": 0,
+      "unknown_with_origin_log_hit": 0,
+      "field_diffs": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "total_field_diffs": 0,
+      "sampling": null
+    },
+    {
+      "slot": "ON_2",
+      "monitor_enabled": true,
+      "elapsed_sec": 120.06,
+      "apply_and_health_sec": 52.083,
+      "probe_wall_sec": 49.303,
+      "detected_faults": 40,
+      "control_false_positives": 0,
+      "unknown_count": 0,
+      "unknown_with_origin_log_hit": 0,
+      "field_diffs": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "total_field_diffs": 0,
+      "sampling": {
+        "complete_snapshots": 30,
+        "mean_gap_sec": 4.034,
+        "gap_histogram_sec": {
+          "4.0": 28,
+          "5.0": 1
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "monitor_on_mean_elapsed_sec": 118.45,
+    "monitor_off_mean_elapsed_sec": 106.41,
+    "elapsed_overhead_sec": 12.05,
+    "monitor_on_mean_probe_wall_sec": 48.21,
+    "monitor_off_mean_probe_wall_sec": 43.16,
+    "probe_wall_overhead_sec": 5.05,
+    "monitor_on_total_unknowns": 0,
+    "monitor_off_total_unknowns": 0,
+    "monitor_on_all_40_0": true,
+    "monitor_off_all_40_0": true
+  }
+}

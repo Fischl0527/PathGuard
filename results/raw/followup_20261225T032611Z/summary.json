@@ -1,0 +1,2270 @@
+{
+  "run_id": "followup-20261225T032611Z",
+  "started_at_utc": "2026-12-25T03:26:11Z",
+  "git_head": "unknown",
+  "frozen_digests": {
+    "src/pathguard/paired_plan.py": "ba6914d86ab6",
+    "src/pathguard/followup.py": "9a6199ce2f44",
+    "src/pathguard/serial_sampling.py": "6e835a2687fe",
+    "src/pathguard/diagnoser.py": "72cdc480f814",
+    "lab/indep_scenarios.py": "226c07edd725"
+  },
+  "rounds": 3,
+  "total_planned_runs": 288,
+  "archive_dir": "results/raw/followup_20261225T032611Z",
+  "completed_at_utc": "2026-12-25T03:46:47Z",
+  "total_wall_sec": 1236.34,
+  "completed_runs": 288,
+  "by_strategy": {
+    "fixed20_g41": {
+      "runs": 72,
+      "exact_matches": 48,
+      "exact_rate": 0.6667,
+      "fault_exact_matches": 30,
+      "fault_runs": 54,
+      "fault_exact_rate": 0.5556,
+      "fault_top1_hits": 39,
+      "control_false_positives": 0,
+      "control_runs": 18,
+      "abstained_fault_runs": 15,
+      "mean_primary_probes": 20,
+      "mean_followup_probes": 0,
+      "mean_serial_probes": 1,
+      "mean_total_probes": 21,
+      "mean_apply_sec": 1.244,
+      "mean_primary_sec": 1.34,
+      "mean_followup_sec": 0.0,
+      "mean_serial_sec": 1.062,
+      "mean_active_verify_sec": 2.403,
+      "median_active_verify_sec": 2.262,
+      "mean_end_to_end_sec": 4.094,
+      "median_end_to_end_sec": 3.873
+    },
+    "paired21": {
+      "runs": 72,
+      "exact_matches": 42,
+      "exact_rate": 0.5833,
+      "fault_exact_matches": 24,
+      "fault_runs": 54,
+      "fault_exact_rate": 0.4444,
+      "fault_top1_hits": 33,
+      "control_false_positives": 0,
+      "control_runs": 18,
+      "abstained_fault_runs": 21,
+      "mean_primary_probes": 21,
+      "mean_followup_probes": 0,
+      "mean_serial_probes": 0.92,
+      "mean_total_probes": 21.92,
+      "mean_apply_sec": 1.228,
+      "mean_primary_sec": 1.325,
+      "mean_followup_sec": 0.0,
+      "mean_serial_sec": 0.977,
+      "mean_active_verify_sec": 2.303,
+      "median_active_verify_sec": 1.64,
+      "mean_end_to_end_sec": 3.964,
+      "median_end_to_end_sec": 3.417
+    },
+    "adaptive_followup": {
+      "runs": 72,
+      "exact_matches": 45,
+      "exact_rate": 0.625,
+      "fault_exact_matches": 27,
+      "fault_runs": 54,
+      "fault_exact_rate": 0.5,
+      "fault_top1_hits": 36,
+      "control_false_positives": 0,
+      "control_runs": 18,
+      "abstained_fault_runs": 18,
+      "mean_primary_probes": 21,
+      "mean_followup_probes": 0.38,
+      "mean_serial_probes": 1,
+      "mean_total_probes": 22.38,
+      "mean_apply_sec": 1.216,
+      "mean_primary_sec": 1.315,
+      "mean_followup_sec": 0.04,
+      "mean_serial_sec": 1.043,
+      "mean_active_verify_sec": 2.399,
+      "median_active_verify_sec": 1.785,
+      "mean_end_to_end_sec": 4.061,
+      "median_end_to_end_sec": 3.53
+    },
+    "full40": {
+      "runs": 72,
+      "exact_matches": 66,
+      "exact_rate": 0.9167,
+      "fault_exact_matches": 48,
+      "fault_runs": 54,
+      "fault_exact_rate": 0.8889,
+      "fault_top1_hits": 54,
+      "control_false_positives": 0,
+      "control_runs": 18,
+      "abstained_fault_runs": 0,
+      "mean_primary_probes": 40,
+      "mean_followup_probes": 0,
+      "mean_serial_probes": 1.62,
+      "mean_total_probes": 41.62,
+      "mean_apply_sec": 1.252,
+      "mean_primary_sec": 1.578,
+      "mean_followup_sec": 0.0,
+      "mean_serial_sec": 1.743,
+      "mean_active_verify_sec": 3.323,
+      "median_active_verify_sec": 2.957,
+      "mean_end_to_end_sec": 5.034,
+      "median_end_to_end_sec": 4.518
+    }
+  },
+  "by_group_and_strategy": {
+    "control": {
+      "fixed20_g41": {
+        "runs": 18,
+        "exact_matches": 18,
+        "exact_rate": 1.0,
+        "fault_exact_matches": 0,
+        "fault_runs": 0,
+        "fault_exact_rate": null,
+        "fault_top1_hits": 0,
+        "control_false_positives": 0,
+        "control_runs": 18,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 20,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0,
+        "mean_total_probes": 20,
+        "mean_apply_sec": 1.155,
+        "mean_primary_sec": 1.508,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.0,
+        "mean_active_verify_sec": 1.508,
+        "median_active_verify_sec": 1.446,
+        "mean_end_to_end_sec": 3.087,
+        "median_end_to_end_sec": 3.058
+      },
+      "paired21": {
+        "runs": 18,
+        "exact_matches": 18,
+        "exact_rate": 1.0,
+        "fault_exact_matches": 0,
+        "fault_runs": 0,
+        "fault_exact_rate": null,
+        "fault_top1_hits": 0,
+        "control_false_positives": 0,
+        "control_runs": 18,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0,
+        "mean_total_probes": 21,
+        "mean_apply_sec": 1.134,
+        "mean_primary_sec": 1.453,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.0,
+        "mean_active_verify_sec": 1.453,
+        "median_active_verify_sec": 1.417,
+        "mean_end_to_end_sec": 3.012,
+        "median_end_to_end_sec": 2.998
+      },
+      "adaptive_followup": {
+        "runs": 18,
+        "exact_matches": 18,
+        "exact_rate": 1.0,
+        "fault_exact_matches": 0,
+        "fault_runs": 0,
+        "fault_exact_rate": null,
+        "fault_top1_hits": 0,
+        "control_false_positives": 0,
+        "control_runs": 18,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0,
+        "mean_total_probes": 21,
+        "mean_apply_sec": 1.155,
+        "mean_primary_sec": 1.436,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.0,
+        "mean_active_verify_sec": 1.436,
+        "median_active_verify_sec": 1.391,
+        "mean_end_to_end_sec": 3.034,
+        "median_end_to_end_sec": 2.97
+      },
+      "full40": {
+        "runs": 18,
+        "exact_matches": 18,
+        "exact_rate": 1.0,
+        "fault_exact_matches": 0,
+        "fault_runs": 0,
+        "fault_exact_rate": null,
+        "fault_top1_hits": 0,
+        "control_false_positives": 0,
+        "control_runs": 18,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 40,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0,
+        "mean_total_probes": 40,
+        "mean_apply_sec": 1.182,
+        "mean_primary_sec": 1.504,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.0,
+        "mean_active_verify_sec": 1.504,
+        "median_active_verify_sec": 1.527,
+        "mean_end_to_end_sec": 3.157,
+        "median_end_to_end_sec": 3.174
+      }
+    },
+    "unseen_single": {
+      "fixed20_g41": {
+        "runs": 24,
+        "exact_matches": 12,
+        "exact_rate": 0.5,
+        "fault_exact_matches": 12,
+        "fault_runs": 24,
+        "fault_exact_rate": 0.5,
+        "fault_top1_hits": 12,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 12,
+        "mean_primary_probes": 20,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0.5,
+        "mean_total_probes": 20.5,
+        "mean_apply_sec": 1.288,
+        "mean_primary_sec": 1.398,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.544,
+        "mean_active_verify_sec": 1.943,
+        "median_active_verify_sec": 1.943,
+        "mean_end_to_end_sec": 3.712,
+        "median_end_to_end_sec": 3.868
+      },
+      "paired21": {
+        "runs": 24,
+        "exact_matches": 6,
+        "exact_rate": 0.25,
+        "fault_exact_matches": 6,
+        "fault_runs": 24,
+        "fault_exact_rate": 0.25,
+        "fault_top1_hits": 6,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 18,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0.25,
+        "mean_total_probes": 21.25,
+        "mean_apply_sec": 1.265,
+        "mean_primary_sec": 1.447,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.229,
+        "mean_active_verify_sec": 1.676,
+        "median_active_verify_sec": 1.513,
+        "mean_end_to_end_sec": 3.409,
+        "median_end_to_end_sec": 3.182
+      },
+      "adaptive_followup": {
+        "runs": 24,
+        "exact_matches": 6,
+        "exact_rate": 0.25,
+        "fault_exact_matches": 6,
+        "fault_runs": 24,
+        "fault_exact_rate": 0.25,
+        "fault_top1_hits": 6,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 18,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 0.25,
+        "mean_total_probes": 21.25,
+        "mean_apply_sec": 1.251,
+        "mean_primary_sec": 1.411,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 0.272,
+        "mean_active_verify_sec": 1.684,
+        "median_active_verify_sec": 1.43,
+        "mean_end_to_end_sec": 3.375,
+        "median_end_to_end_sec": 3.09
+      },
+      "full40": {
+        "runs": 24,
+        "exact_matches": 24,
+        "exact_rate": 1.0,
+        "fault_exact_matches": 24,
+        "fault_runs": 24,
+        "fault_exact_rate": 1.0,
+        "fault_top1_hits": 24,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 40,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 1,
+        "mean_total_probes": 41,
+        "mean_apply_sec": 1.229,
+        "mean_primary_sec": 1.531,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 1.116,
+        "mean_active_verify_sec": 2.647,
+        "median_active_verify_sec": 2.658,
+        "mean_end_to_end_sec": 4.374,
+        "median_end_to_end_sec": 4.439
+      }
+    },
+    "compound": {
+      "fixed20_g41": {
+        "runs": 18,
+        "exact_matches": 12,
+        "exact_rate": 0.6667,
+        "fault_exact_matches": 12,
+        "fault_runs": 18,
+        "fault_exact_rate": 0.6667,
+        "fault_top1_hits": 18,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 20,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 2.33,
+        "mean_total_probes": 22.33,
+        "mean_apply_sec": 1.228,
+        "mean_primary_sec": 1.116,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 2.391,
+        "mean_active_verify_sec": 3.509,
+        "median_active_verify_sec": 3.432,
+        "mean_end_to_end_sec": 5.195,
+        "median_end_to_end_sec": 5.241
+      },
+      "paired21": {
+        "runs": 18,
+        "exact_matches": 12,
+        "exact_rate": 0.6667,
+        "fault_exact_matches": 12,
+        "fault_runs": 18,
+        "fault_exact_rate": 0.6667,
+        "fault_top1_hits": 18,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 2.5,
+        "mean_total_probes": 23.5,
+        "mean_apply_sec": 1.323,
+        "mean_primary_sec": 1.074,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 2.662,
+        "mean_active_verify_sec": 3.737,
+        "median_active_verify_sec": 3.34,
+        "mean_end_to_end_sec": 5.501,
+        "median_end_to_end_sec": 5.296
+      },
+      "adaptive_followup": {
+        "runs": 18,
+        "exact_matches": 12,
+        "exact_rate": 0.6667,
+        "fault_exact_matches": 12,
+        "fault_runs": 18,
+        "fault_exact_rate": 0.6667,
+        "fault_top1_hits": 18,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 2.5,
+        "mean_total_probes": 23.5,
+        "mean_apply_sec": 1.215,
+        "mean_primary_sec": 1.098,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 2.397,
+        "mean_active_verify_sec": 3.497,
+        "median_active_verify_sec": 3.383,
+        "mean_end_to_end_sec": 5.146,
+        "median_end_to_end_sec": 4.98
+      },
+      "full40": {
+        "runs": 18,
+        "exact_matches": 15,
+        "exact_rate": 0.8333,
+        "fault_exact_matches": 15,
+        "fault_runs": 18,
+        "fault_exact_rate": 0.8333,
+        "fault_top1_hits": 18,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 40,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 3.33,
+        "mean_total_probes": 43.33,
+        "mean_apply_sec": 1.358,
+        "mean_primary_sec": 1.522,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 3.437,
+        "mean_active_verify_sec": 4.961,
+        "median_active_verify_sec": 4.347,
+        "mean_end_to_end_sec": 6.745,
+        "median_end_to_end_sec": 6.052
+      }
+    },
+    "incomplete_obs": {
+      "fixed20_g41": {
+        "runs": 12,
+        "exact_matches": 6,
+        "exact_rate": 0.5,
+        "fault_exact_matches": 6,
+        "fault_runs": 12,
+        "fault_exact_rate": 0.5,
+        "fault_top1_hits": 9,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 3,
+        "mean_primary_probes": 20,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 1.5,
+        "mean_total_probes": 21.5,
+        "mean_apply_sec": 1.315,
+        "mean_primary_sec": 1.305,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 1.699,
+        "mean_active_verify_sec": 3.006,
+        "median_active_verify_sec": 2.501,
+        "mean_end_to_end_sec": 4.717,
+        "median_end_to_end_sec": 4.054
+      },
+      "paired21": {
+        "runs": 12,
+        "exact_matches": 6,
+        "exact_rate": 0.5,
+        "fault_exact_matches": 6,
+        "fault_runs": 12,
+        "fault_exact_rate": 0.5,
+        "fault_top1_hits": 9,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 3,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 1.25,
+        "mean_total_probes": 22.25,
+        "mean_apply_sec": 1.151,
+        "mean_primary_sec": 1.266,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 1.412,
+        "mean_active_verify_sec": 2.68,
+        "median_active_verify_sec": 2.661,
+        "mean_end_to_end_sec": 4.196,
+        "median_end_to_end_sec": 4.037
+      },
+      "adaptive_followup": {
+        "runs": 12,
+        "exact_matches": 9,
+        "exact_rate": 0.75,
+        "fault_exact_matches": 9,
+        "fault_runs": 12,
+        "fault_exact_rate": 0.75,
+        "fault_top1_hits": 12,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 21,
+        "mean_followup_probes": 2.25,
+        "mean_serial_probes": 1.75,
+        "mean_total_probes": 25,
+        "mean_apply_sec": 1.238,
+        "mean_primary_sec": 1.265,
+        "mean_followup_sec": 0.24,
+        "mean_serial_sec": 2.118,
+        "mean_active_verify_sec": 3.625,
+        "median_active_verify_sec": 3.677,
+        "mean_end_to_end_sec": 5.348,
+        "median_end_to_end_sec": 5.396
+      },
+      "full40": {
+        "runs": 12,
+        "exact_matches": 9,
+        "exact_rate": 0.75,
+        "fault_exact_matches": 9,
+        "fault_runs": 12,
+        "fault_exact_rate": 0.75,
+        "fault_top1_hits": 12,
+        "control_false_positives": 0,
+        "control_runs": 0,
+        "abstained_fault_runs": 0,
+        "mean_primary_probes": 40,
+        "mean_followup_probes": 0,
+        "mean_serial_probes": 2.75,
+        "mean_total_probes": 42.75,
+        "mean_apply_sec": 1.244,
+        "mean_primary_sec": 1.869,
+        "mean_followup_sec": 0.0,
+        "mean_serial_sec": 3.073,
+        "mean_active_verify_sec": 4.944,
+        "median_active_verify_sec": 4.313,
+        "mean_end_to_end_sec": 6.607,
+        "median_end_to_end_sec": 6.134
+      }
+    }
+  },
+  "adaptive_vs_full40_scenario_diffs": [
+    {
+      "scenario_id": "F07",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F10",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F11",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F12",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F13",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F14",
+      "group": "unseen_single",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    },
+    {
+      "scenario_id": "F19",
+      "group": "compound",
+      "adaptive_exact_3r": 0,
+      "full40_exact_3r": 3
+    }
+  ],
+  "per_scenario": {
+    "F01": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.381,
+          "mean_e2e_sec": 3.195,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.438,
+          "mean_e2e_sec": 2.937,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.658,
+          "mean_e2e_sec": 3.229,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.562,
+          "mean_e2e_sec": 3.248,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F02": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.593,
+          "mean_e2e_sec": 3.216,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.371,
+          "mean_e2e_sec": 2.982,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.321,
+          "mean_e2e_sec": 3.024,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.613,
+          "mean_e2e_sec": 3.207,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F03": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.375,
+          "mean_e2e_sec": 2.899,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.36,
+          "mean_e2e_sec": 2.911,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.38,
+          "mean_e2e_sec": 2.973,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.433,
+          "mean_e2e_sec": 3.196,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F04": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.556,
+          "mean_e2e_sec": 3.076,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.691,
+          "mean_e2e_sec": 3.309,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.383,
+          "mean_e2e_sec": 2.908,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.502,
+          "mean_e2e_sec": 3.234,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F05": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.668,
+          "mean_e2e_sec": 3.212,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.399,
+          "mean_e2e_sec": 2.923,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.404,
+          "mean_e2e_sec": 3.017,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.483,
+          "mean_e2e_sec": 3.13,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F06": {
+      "group": "control",
+      "true_layers": [],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.473,
+          "mean_e2e_sec": 2.926,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.46,
+          "mean_e2e_sec": 3.007,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.468,
+          "mean_e2e_sec": 3.055,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 40,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.432,
+          "mean_e2e_sec": 2.925,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    },
+    "F07": {
+      "group": "unseen_single",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.388,
+          "mean_e2e_sec": 3.955,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.436,
+          "mean_e2e_sec": 3.155,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.373,
+          "mean_e2e_sec": 2.915,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.501,
+          "mean_e2e_sec": 3.993,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F08": {
+      "group": "unseen_single",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.344,
+          "mean_e2e_sec": 3.98,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.225,
+          "mean_e2e_sec": 3.733,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.307,
+          "mean_e2e_sec": 3.706,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.912,
+          "mean_e2e_sec": 4.427,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F09": {
+      "group": "unseen_single",
+      "true_layers": [
+        "service_binding"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.536,
+          "mean_e2e_sec": 4.591,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.462,
+          "mean_e2e_sec": 4.196,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.697,
+          "mean_e2e_sec": 4.552,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.606,
+          "mean_e2e_sec": 4.493,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        }
+      }
+    },
+    "F10": {
+      "group": "unseen_single",
+      "true_layers": [
+        "service_binding"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.623,
+          "mean_e2e_sec": 4.407,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.563,
+          "mean_e2e_sec": 3.806,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.375,
+          "mean_e2e_sec": 2.969,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.623,
+          "mean_e2e_sec": 4.388,
+          "predicted_by_round": [
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ],
+            [
+              "service_binding"
+            ]
+          ]
+        }
+      }
+    },
+    "F11": {
+      "group": "unseen_single",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.37,
+          "mean_e2e_sec": 3.344,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.386,
+          "mean_e2e_sec": 3.084,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.331,
+          "mean_e2e_sec": 3.331,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.015,
+          "mean_e2e_sec": 4.944,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F12": {
+      "group": "unseen_single",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.478,
+          "mean_e2e_sec": 3.4,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.464,
+          "mean_e2e_sec": 3.249,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.543,
+          "mean_e2e_sec": 3.239,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.374,
+          "mean_e2e_sec": 4.196,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F13": {
+      "group": "unseen_single",
+      "true_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.41,
+          "mean_e2e_sec": 3.019,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.422,
+          "mean_e2e_sec": 3.138,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.432,
+          "mean_e2e_sec": 3.075,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.819,
+          "mean_e2e_sec": 4.522,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv6_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F14": {
+      "group": "unseen_single",
+      "true_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.399,
+          "mean_e2e_sec": 3.004,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.452,
+          "mean_e2e_sec": 2.913,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.413,
+          "mean_e2e_sec": 3.21,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 41,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.328,
+          "mean_e2e_sec": 4.028,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv6_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F15": {
+      "group": "compound",
+      "true_layers": [
+        "reverse_proxy_config",
+        "firewall_ipv4_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 24,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 5.091,
+          "mean_e2e_sec": 6.868,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 26,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 6.155,
+          "mean_e2e_sec": 7.96,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 26,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 5.777,
+          "mean_e2e_sec": 7.586,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 0,
+          "mean_total_probes": 47,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 8.788,
+          "mean_e2e_sec": 10.855,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F16": {
+      "group": "compound",
+      "true_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.165,
+          "mean_e2e_sec": 5.704,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 24,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.579,
+          "mean_e2e_sec": 6.298,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 24,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.083,
+          "mean_e2e_sec": 5.72,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 43,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.364,
+          "mean_e2e_sec": 6.077,
+          "predicted_by_round": [
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ],
+            [
+              "firewall_ipv6_policy",
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F17": {
+      "group": "compound",
+      "true_layers": [
+        "firewall_rule_order",
+        "service_binding"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.098,
+          "mean_e2e_sec": 5.043,
+          "predicted_by_round": [
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.179,
+          "mean_e2e_sec": 4.716,
+          "predicted_by_round": [
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.065,
+          "mean_e2e_sec": 4.866,
+          "predicted_by_round": [
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 43,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.382,
+          "mean_e2e_sec": 5.845,
+          "predicted_by_round": [
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ],
+            [
+              "firewall_rule_order",
+              "service_binding"
+            ]
+          ]
+        }
+      }
+    },
+    "F18": {
+      "group": "compound",
+      "true_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.984,
+          "mean_e2e_sec": 4.563,
+          "predicted_by_round": [
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.293,
+          "mean_e2e_sec": 5.395,
+          "predicted_by_round": [
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.847,
+          "mean_e2e_sec": 4.361,
+          "predicted_by_round": [
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 42,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.585,
+          "mean_e2e_sec": 5.262,
+          "predicted_by_round": [
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ],
+            [
+              "nat_forward_bypass",
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F19": {
+      "group": "compound",
+      "true_layers": [
+        "firewall_ipv4_policy",
+        "firewall_ipv6_policy"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.295,
+          "mean_e2e_sec": 3.901,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.918,
+          "mean_e2e_sec": 3.438,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.852,
+          "mean_e2e_sec": 3.446,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ],
+            [
+              "firewall_ipv4_policy"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 42,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.234,
+          "mean_e2e_sec": 5.937,
+          "predicted_by_round": [
+            [
+              "firewall_ipv4_policy",
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv4_policy",
+              "firewall_ipv6_policy"
+            ],
+            [
+              "firewall_ipv4_policy",
+              "firewall_ipv6_policy"
+            ]
+          ]
+        }
+      }
+    },
+    "F20": {
+      "group": "compound",
+      "true_layers": [
+        "reverse_proxy_config",
+        "service_binding"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.419,
+          "mean_e2e_sec": 5.088,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.299,
+          "mean_e2e_sec": 5.201,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.361,
+          "mean_e2e_sec": 4.896,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 43,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.416,
+          "mean_e2e_sec": 6.491,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ],
+            [
+              "reverse_proxy_config",
+              "service_binding"
+            ]
+          ]
+        }
+      }
+    },
+    "F21": {
+      "group": "incomplete_obs",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.259,
+          "mean_e2e_sec": 4.199,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.377,
+          "mean_e2e_sec": 3.807,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.328,
+          "mean_e2e_sec": 4.061,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 42,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.757,
+          "mean_e2e_sec": 5.31,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F22": {
+      "group": "incomplete_obs",
+      "true_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 22,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.789,
+          "mean_e2e_sec": 4.277,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 2.898,
+          "mean_e2e_sec": 4.357,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 0,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 3.156,
+          "mean_e2e_sec": 4.705,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 0,
+          "mean_total_probes": 43,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.569,
+          "mean_e2e_sec": 6.144,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F23": {
+      "group": "incomplete_obs",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 0,
+          "mean_total_probes": 20,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.568,
+          "mean_e2e_sec": 3.226,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "paired21": {
+          "exact_3r": 0,
+          "mean_total_probes": 21,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 1.438,
+          "mean_e2e_sec": 3.061,
+          "predicted_by_round": [
+            [],
+            [],
+            []
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 32,
+          "mean_followup_probes": 9,
+          "mean_active_sec": 4.556,
+          "mean_e2e_sec": 6.627,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 42,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.146,
+          "mean_e2e_sec": 5.954,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    },
+    "F24": {
+      "group": "incomplete_obs",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "strategies": {
+        "fixed20_g41": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 5.409,
+          "mean_e2e_sec": 7.166,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "paired21": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.007,
+          "mean_e2e_sec": 5.561,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "adaptive_followup": {
+          "exact_3r": 3,
+          "mean_total_probes": 23,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 4.46,
+          "mean_e2e_sec": 6.001,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        },
+        "full40": {
+          "exact_3r": 3,
+          "mean_total_probes": 44,
+          "mean_followup_probes": 0,
+          "mean_active_sec": 7.304,
+          "mean_e2e_sec": 9.021,
+          "predicted_by_round": [
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ],
+            [
+              "reverse_proxy_config"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

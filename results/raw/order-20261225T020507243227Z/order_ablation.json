@@ -1,0 +1,198 @@
+{
+  "run": "order-20261225T020507243227Z",
+  "fields": [
+    "expected",
+    "predicted",
+    "observed",
+    "tcp_status",
+    "http_status",
+    "response_service_id",
+    "server_log_hit",
+    "diff_status"
+  ],
+  "configs": 48,
+  "reverse": {
+    "order": [
+      "balanced",
+      "short",
+      "main"
+    ],
+    "balanced": {
+      "requests": 768,
+      "workers": [
+        6,
+        3,
+        3
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "finished": "2026-12-25T02:07:13Z",
+      "elapsed_sec": 125.65,
+      "other_sec": 19.63166258214042,
+      "detected": 40,
+      "controls": 0,
+      "apply_And_health_sec": 54.95437826483976,
+      "probe_wall_sec": 51.06395915301982
+    },
+    "short": {
+      "requests": 768,
+      "workers": [
+        4,
+        4,
+        4
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "finished": "2026-12-25T02:09:34Z",
+      "elapsed_sec": 140.43,
+      "other_sec": 19.157919479249983,
+      "detected": 40,
+      "controls": 0,
+      "apply_And_health_sec": 54.88197100581601,
+      "probe_wall_sec": 66.39010951493401
+    },
+    "main": {
+      "requests": 1728,
+      "workers": [
+        4,
+        4,
+        4
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "finished": "2026-12-25T02:12:00Z",
+      "elapsed_sec": 146.29,
+      "other_sec": 20.405671509178347,
+      "detected": 40,
+      "controls": 0,
+      "apply_And_health_sec": 56.099375428282656,
+      "probe_wall_sec": 69.78495306253899
+    },
+    "saving_pct": {
+      "main": {
+        "elapsed_sec": 14.11,
+        "probe_wall_sec": 26.83
+      },
+      "short": {
+        "elapsed_sec": 10.52,
+        "probe_wall_sec": 23.08
+      }
+    }
+  },
+  "forward": {
+    "order": [
+      "main",
+      "short",
+      "balanced"
+    ],
+    "main": {
+      "requests": 1728,
+      "workers": [
+        4,
+        4,
+        4
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 16,
+        "tcp_status": 16,
+        "http_status": 16,
+        "response_service_id": 16,
+        "server_log_hit": 0,
+        "diff_status": 16
+      },
+      "finished": "2026-12-25T02:14:20Z",
+      "elapsed_sec": 140.19,
+      "other_sec": 20.327087486335074,
+      "detected": 39,
+      "controls": 0,
+      "apply_And_health_sec": 53.60870124830399,
+      "probe_wall_sec": 66.25421126536094
+    },
+    "short": {
+      "requests": 768,
+      "workers": [
+        4,
+        4,
+        4
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "finished": "2026-12-25T02:16:42Z",
+      "elapsed_sec": 141.44,
+      "other_sec": 18.42391157214064,
+      "detected": 40,
+      "controls": 0,
+      "apply_And_health_sec": 54.99286700284574,
+      "probe_wall_sec": 68.02322142501362
+    },
+    "balanced": {
+      "requests": 768,
+      "workers": [
+        6,
+        3,
+        3
+      ],
+      "changes": {
+        "expected": 0,
+        "predicted": 0,
+        "observed": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "diff_status": 0
+      },
+      "finished": "2026-12-25T02:18:46Z",
+      "elapsed_sec": 123.37,
+      "other_sec": 19.76321612194181,
+      "detected": 40,
+      "controls": 0,
+      "apply_And_health_sec": 54.484974703751504,
+      "probe_wall_sec": 49.12180917430669
+    },
+    "saving_pct": {
+      "main": {
+        "elapsed_sec": 12.0,
+        "probe_wall_sec": 25.86
+      },
+      "short": {
+        "elapsed_sec": 12.78,
+        "probe_wall_sec": 27.79
+      }
+    }
+  }
+}

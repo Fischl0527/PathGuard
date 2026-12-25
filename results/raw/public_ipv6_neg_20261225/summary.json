@@ -1,0 +1,122 @@
+{
+  "ready": true,
+  "executed_at_utc": "2026-12-25T02:02:45.966Z",
+  "archive_dir": "results/raw/public_ipv6_neg_20261225",
+  "batches_count": 3,
+  "batch_sizes": [
+    4,
+    3,
+    3
+  ],
+  "total_probes": 20,
+  "origin_log_total": 17,
+  "cf_origin_health_ok": true,
+  "experiments": [
+    {
+      "exp_id": "P3d",
+      "label": "外部控制端 IPv6 -> Cloudflare 域名封闭管理接口 (/admin)",
+      "target_desc": "https://pg-lab.[redacted-domain]/admin",
+      "ip_family": "ipv6",
+      "expected": "DENY",
+      "samples": 10,
+      "known_samples": 7,
+      "unknown_samples": 3,
+      "observed_summary": "PARTIAL",
+      "conformant": null,
+      "match_rate": 1.0,
+      "median_ms": 3124.97,
+      "iqr_ms": 958.98,
+      "origin_verified_hits": 7,
+      "conformant_count": 7,
+      "clopper_pearson_known_95ci": [
+        0.590384,
+        1.0
+      ],
+      "clopper_pearson_total_95ci": [
+        0.347547,
+        0.93326
+      ],
+      "min_ms": 1553.02,
+      "max_ms": 4101.18,
+      "median_order_ci": {
+        "n": 10,
+        "median_ms": 3124.97,
+        "order_k_1based": 2,
+        "order_bounds_1based": [
+          2,
+          9
+        ],
+        "nonparam_ci_low_ms": 1595.15,
+        "nonparam_ci_high_ms": 3452.67,
+        "exact_ci_coverage": 0.978515625,
+        "exact_ci_coverage_pct": 97.85,
+        "minmax_ci_low_ms": 1553.02,
+        "minmax_ci_high_ms": 4101.18,
+        "minmax_exact_coverage": 0.998046875,
+        "minmax_exact_coverage_pct": 99.8
+      }
+    },
+    {
+      "exp_id": "P5d",
+      "label": "未授权请求 (无令牌) -> Tailscale IPv6 管理服务 (:18083)",
+      "target_desc": "Tailscale [fd7a:115c:a1e0::xxxx]:18083 (no token)",
+      "ip_family": "ipv6",
+      "expected": "DENY",
+      "samples": 10,
+      "known_samples": 10,
+      "unknown_samples": 0,
+      "observed_summary": "DENY_EVIDENCED",
+      "conformant": true,
+      "match_rate": 1.0,
+      "median_ms": 19.33,
+      "iqr_ms": 17.53,
+      "origin_verified_hits": 10,
+      "conformant_count": 10,
+      "clopper_pearson_known_95ci": [
+        0.691503,
+        1.0
+      ],
+      "clopper_pearson_total_95ci": [
+        0.691503,
+        1.0
+      ],
+      "min_ms": 7.14,
+      "max_ms": 32.17,
+      "median_order_ci": {
+        "n": 10,
+        "median_ms": 19.33,
+        "order_k_1based": 2,
+        "order_bounds_1based": [
+          2,
+          9
+        ],
+        "nonparam_ci_low_ms": 7.45,
+        "nonparam_ci_high_ms": 31.98,
+        "exact_ci_coverage": 0.978515625,
+        "exact_ci_coverage_pct": 97.85,
+        "minmax_ci_low_ms": 7.14,
+        "minmax_ci_high_ms": 32.17,
+        "minmax_exact_coverage": 0.998046875,
+        "minmax_exact_coverage_pct": 99.8
+      }
+    }
+  ],
+  "combined_with_public_main_20261216": {
+    "public_main_known_conformant": "80/80",
+    "public_main_unknown": 30,
+    "ipv6_neg_known_conformant": "17/17",
+    "ipv6_neg_unknown": 3,
+    "combined_known_conformant": "97/97",
+    "combined_known_rate": 1.0,
+    "combined_known_95ci": [
+      0.962684,
+      1.0
+    ],
+    "combined_conservative_conformant": "97/130",
+    "combined_conservative_rate": 0.7462,
+    "combined_conservative_95ci": [
+      0.662378,
+      0.818377
+    ]
+  }
+}

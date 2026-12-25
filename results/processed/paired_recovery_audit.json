@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "source_archives": [
+    "results/raw/isolated_main/records.jsonl",
+    "results/raw/five-20261219T143213709393Z",
+    "results/raw/serial-20261220"
+  ],
+  "paired_plan_summary": {
+    "base_plan_size": 36,
+    "full_plan_size": 40,
+    "auth_negative_count": 4,
+    "original_minimum": 16,
+    "original_solutions": 64,
+    "augmented_plan_size": 20,
+    "augmented_exact_18_count": 48,
+    "paired_minimum": 21,
+    "distinct_paired_solutions": 32,
+    "paired_exact_18_count": 32,
+    "paired_restore_pct": 100.0,
+    "single_addition_restore_pct": 30.0,
+    "single_addition_restored": 96,
+    "single_addition_total": 320,
+    "all_modes_match": true
+  },
+  "masking_single_loss": {
+    "losses_per_trial": 1,
+    "trials": 680,
+    "evaluated_scenario_count": 17,
+    "evaluated_scenarios": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18"
+    ],
+    "excluded_scenarios": [
+      {
+        "scenario_id": "E11",
+        "reason": "no_non_unknown_observations",
+        "valid_positions": 0
+      }
+    ],
+    "ingress_service_vs_full40": {
+      "exact_disagreements": 0,
+      "predicted_layer_set_disagreements": 0,
+      "abstain_disagreements": 0,
+      "top1_order_disagreements": 1,
+      "top1_hit_disagreements": 0,
+      "top1_order_disagreements_both_hit": 1,
+      "request_reduction_pct": 42.7,
+      "by_scenario": {
+        "E09": {
+          "exact_disagreements": 0,
+          "predicted_layer_set_disagreements": 0,
+          "abstain_disagreements": 0,
+          "top1_order_disagreements": 1,
+          "top1_hit_disagreements": 0,
+          "top1_order_disagreements_both_hit": 1
+        }
+      },
+      "layer_set_disagree_examples": [],
+      "top1_order_disagree_examples": [
+        {
+          "scenario": "E09",
+          "masked": [
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        }
+      ]
+    },
+    "strategies": {
+      "paired21": {
+        "n": 680,
+        "exact": 666,
+        "abstained": 3,
+        "other_layers": 11,
+        "primary_total": 14280,
+        "serial_total": 1608,
+        "mean_primary": 21.0,
+        "mean_requests": 23.3647,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E04": 1,
+          "E06": 2,
+          "E07": 2,
+          "E09": 1,
+          "E10": 2,
+          "E15": 1,
+          "E16": 2,
+          "E17": 1,
+          "E18": 1
+        },
+        "top1_hit": 677
+      },
+      "sibling": {
+        "n": 680,
+        "exact": 672,
+        "abstained": 3,
+        "other_layers": 5,
+        "primary_total": 14433,
+        "serial_total": 1631,
+        "mean_primary": 21.225,
+        "mean_requests": 23.6235,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E04": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E15": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 677
+      },
+      "ingress_service": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 15283,
+        "serial_total": 1666,
+        "mean_primary": 22.475,
+        "mean_requests": 24.925,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 679
+      },
+      "service": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 16405,
+        "serial_total": 1716,
+        "mean_primary": 24.125,
+        "mean_requests": 26.6485,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 679
+      },
+      "ingress": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 17629,
+        "serial_total": 1817,
+        "mean_primary": 25.925,
+        "mean_requests": 28.5971,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 679
+      },
+      "all_remaining": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 21063,
+        "serial_total": 2020,
+        "mean_primary": 30.975,
+        "mean_requests": 33.9456,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 679
+      },
+      "full40": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 27200,
+        "serial_total": 2377,
+        "mean_primary": 40.0,
+        "mean_requests": 43.4956,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        },
+        "top1_hit": 679
+      }
+    }
+  },
+  "masking_double_loss": {
+    "losses_per_trial": 2,
+    "trials": 13260,
+    "evaluated_scenario_count": 17,
+    "evaluated_scenarios": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18"
+    ],
+    "excluded_scenarios": [
+      {
+        "scenario_id": "E11",
+        "reason": "no_non_unknown_observations",
+        "valid_positions": 0
+      }
+    ],
+    "ingress_service_vs_full40": {
+      "exact_disagreements": 0,
+      "predicted_layer_set_disagreements": 0,
+      "abstain_disagreements": 0,
+      "top1_order_disagreements": 35,
+      "top1_hit_disagreements": 0,
+      "top1_order_disagreements_both_hit": 35,
+      "request_reduction_pct": 39.47,
+      "by_scenario": {
+        "E09": {
+          "exact_disagreements": 0,
+          "predicted_layer_set_disagreements": 0,
+          "abstain_disagreements": 0,
+          "top1_order_disagreements": 35,
+          "top1_hit_disagreements": 0,
+          "top1_order_disagreements_both_hit": 35
+        }
+      },
+      "layer_set_disagree_examples": [],
+      "top1_order_disagree_examples": [
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv4:public",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv6:public",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv4:backend",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv6:backend",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv4:admin",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:direct_ip:ipv6:admin",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:proxy_overlay:ipv4:public",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:proxy_overlay:ipv6:public",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:proxy_overlay:ipv4:admin",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        },
+        {
+          "scenario": "E09",
+          "masked": [
+            "public_client:proxy_overlay:ipv6:admin",
+            "authorized_admin:proxy_overlay:ipv6:admin"
+          ],
+          "adaptive_top1": "firewall_ipv4_policy",
+          "full40_top1": "reverse_proxy_config",
+          "adaptive_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "full40_layers": [
+            "firewall_ipv4_policy",
+            "reverse_proxy_config"
+          ],
+          "both_hit": true
+        }
+      ]
+    },
+    "strategies": {
+      "paired21": {
+        "n": 13260,
+        "exact": 12709,
+        "abstained": 122,
+        "other_layers": 429,
+        "primary_total": 278460,
+        "serial_total": 30723,
+        "mean_primary": 21.0,
+        "mean_requests": 23.317,
+        "incomplete_by_scenario": {
+          "E01": 1,
+          "E02": 39,
+          "E04": 39,
+          "E06": 77,
+          "E07": 77,
+          "E08": 2,
+          "E09": 40,
+          "E10": 77,
+          "E12": 2,
+          "E13": 1,
+          "E15": 39,
+          "E16": 77,
+          "E17": 40,
+          "E18": 40
+        },
+        "top1_hit": 13136
+      },
+      "sibling": {
+        "n": 13260,
+        "exact": 12935,
+        "abstained": 117,
+        "other_layers": 208,
+        "primary_total": 284427,
+        "serial_total": 31594,
+        "mean_primary": 21.45,
+        "mean_requests": 23.8327,
+        "incomplete_by_scenario": {
+          "E01": 1,
+          "E02": 39,
+          "E04": 38,
+          "E06": 40,
+          "E07": 40,
+          "E08": 2,
+          "E09": 2,
+          "E10": 40,
+          "E12": 2,
+          "E15": 39,
+          "E16": 40,
+          "E17": 2,
+          "E18": 40
+        },
+        "top1_hit": 13141
+      },
+      "ingress_service": {
+        "n": 13260,
+        "exact": 13024,
+        "abstained": 39,
+        "other_layers": 197,
+        "primary_total": 315877,
+        "serial_total": 32930,
+        "mean_primary": 23.8218,
+        "mean_requests": 26.3052,
+        "incomplete_by_scenario": {
+          "E02": 39,
+          "E06": 39,
+          "E07": 39,
+          "E09": 2,
+          "E10": 39,
+          "E16": 38,
+          "E17": 1,
+          "E18": 39
+        },
+        "top1_hit": 13221
+      },
+      "full40": {
+        "n": 13260,
+        "exact": 13024,
+        "abstained": 39,
+        "other_layers": 197,
+        "primary_total": 530400,
+        "serial_total": 45885,
+        "mean_primary": 40.0,
+        "mean_requests": 43.4604,
+        "incomplete_by_scenario": {
+          "E02": 39,
+          "E06": 39,
+          "E07": 39,
+          "E09": 2,
+          "E10": 39,
+          "E16": 38,
+          "E17": 1,
+          "E18": 39
+        },
+        "top1_hit": 13221
+      }
+    }
+  },
+  "combined_masking": {
+    "total_trials": 13940,
+    "evaluated_scenario_count": 17,
+    "excluded_scenarios": [
+      {
+        "scenario_id": "E11",
+        "reason": "no_non_unknown_observations",
+        "valid_positions": 0
+      }
+    ],
+    "exact_disagreements": 0,
+    "predicted_layer_set_disagreements": 0,
+    "abstain_disagreements": 0,
+    "top1_order_disagreements": 36,
+    "top1_hit_disagreements": 0,
+    "top1_order_disagreements_both_hit": 36,
+    "by_scenario": {
+      "E09": {
+        "exact_disagreements": 0,
+        "predicted_layer_set_disagreements": 0,
+        "abstain_disagreements": 0,
+        "top1_order_disagreements": 36,
+        "top1_hit_disagreements": 0,
+        "top1_order_disagreements_both_hit": 36
+      }
+    }
+  }
+}

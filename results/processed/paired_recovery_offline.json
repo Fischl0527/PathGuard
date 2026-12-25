@@ -1,0 +1,444 @@
+{
+  "original_main_rows": 5184,
+  "matched_day19_day20_pairs": 720,
+  "paired_plan_proof": {
+    "original_minimum": 16,
+    "original_solutions": 64,
+    "required_direct": 11,
+    "disjoint_proxy_witnesses": [
+      "M23",
+      "M24",
+      "M31",
+      "M32",
+      "M33"
+    ],
+    "required_auth_positives": [
+      "authorized_admin:proxy_overlay:ipv4:admin",
+      "authorized_admin:proxy_overlay:ipv6:admin"
+    ],
+    "required_auth_negatives": [
+      "authorized_admin:proxy_overlay:ipv4:admin:invalid",
+      "authorized_admin:proxy_overlay:ipv4:admin:missing",
+      "authorized_admin:proxy_overlay:ipv6:admin:invalid",
+      "authorized_admin:proxy_overlay:ipv6:admin:missing"
+    ],
+    "paired_minimum": 21,
+    "constrained_counts_by_size": {
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 32
+    },
+    "distinct_paired_solutions": 32
+  },
+  "e12_case_study": {
+    "N01": {
+      "size": 20,
+      "e12_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "e12_exact": true
+    },
+    "N41": {
+      "size": 20,
+      "e12_predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "e12_exact": false
+    },
+    "P01": {
+      "size": 21,
+      "e12_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "e12_exact": true
+    },
+    "P09": {
+      "size": 21,
+      "e12_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "e12_exact": true
+    }
+  },
+  "mode_exact_histograms": {
+    "19_recorded": {
+      "16": {
+        "16": 16,
+        "17": 48
+      },
+      "20": {
+        "17": 16,
+        "18": 48
+      },
+      "21": {
+        "18": 32
+      },
+      "36": {
+        "17": 1
+      },
+      "40": {
+        "18": 1
+      }
+    },
+    "20_exhaustive": {
+      "16": {
+        "16": 16,
+        "17": 48
+      },
+      "20": {
+        "17": 16,
+        "18": 48
+      },
+      "21": {
+        "18": 32
+      },
+      "36": {
+        "17": 1
+      },
+      "40": {
+        "18": 1
+      }
+    },
+    "20_adaptive": {
+      "16": {
+        "16": 16,
+        "17": 48
+      },
+      "20": {
+        "17": 16,
+        "18": 48
+      },
+      "21": {
+        "18": 32
+      },
+      "36": {
+        "17": 1
+      },
+      "40": {
+        "18": 1
+      }
+    }
+  },
+  "day20_adaptive_distribution": {
+    "16": {
+      "exact_counts": {
+        "16": 16,
+        "17": 48
+      },
+      "not_exact_scenarios": {
+        "E03": 48,
+        "E03|E12": 16
+      },
+      "total_serial_replays": {
+        "34": 16,
+        "36": 32,
+        "38": 16
+      }
+    },
+    "20": {
+      "exact_counts": {
+        "17": 16,
+        "18": 48
+      },
+      "not_exact_scenarios": {
+        "": 48,
+        "E12": 16
+      },
+      "total_serial_replays": {
+        "36": 16,
+        "38": 32,
+        "40": 16
+      }
+    },
+    "21": {
+      "exact_counts": {
+        "18": 32
+      },
+      "not_exact_scenarios": {
+        "": 32
+      },
+      "total_serial_replays": {
+        "41": 16,
+        "43": 16
+      }
+    },
+    "36": {
+      "exact_counts": {
+        "17": 1
+      },
+      "not_exact_scenarios": {
+        "E03": 1
+      },
+      "total_serial_replays": {
+        "58": 1
+      }
+    },
+    "40": {
+      "exact_counts": {
+        "18": 1
+      },
+      "not_exact_scenarios": {
+        "": 1
+      },
+      "total_serial_replays": {
+        "60": 1
+      }
+    }
+  },
+  "single_addition_comparison": {
+    "all_total": 1280,
+    "all_exact": 1056,
+    "all_exact_pct": 82.5,
+    "previously_incomplete_total": 320,
+    "previously_incomplete_restored": 96,
+    "previously_incomplete_restored_pct": 30.0,
+    "paired_counterpart_total": 64,
+    "paired_counterpart_all_exact": 64,
+    "paired_counterpart_restored": 16,
+    "paired_counterpart_restored_pct": 100.0,
+    "regressions": 0
+  },
+  "masking_single_loss": {
+    "losses_per_trial": 1,
+    "trials": 680,
+    "ingress_service_vs_full40_exact_disagreements": 0,
+    "ingress_service_vs_full40_request_reduction_pct": 42.7,
+    "disagree_examples": [],
+    "strategies": {
+      "paired21": {
+        "n": 680,
+        "exact": 666,
+        "abstained": 3,
+        "other_layers": 11,
+        "primary_total": 14280,
+        "serial_total": 1608,
+        "mean_primary": 21.0,
+        "mean_requests": 23.3647,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E04": 1,
+          "E06": 2,
+          "E07": 2,
+          "E09": 1,
+          "E10": 2,
+          "E15": 1,
+          "E16": 2,
+          "E17": 1,
+          "E18": 1
+        }
+      },
+      "sibling": {
+        "n": 680,
+        "exact": 672,
+        "abstained": 3,
+        "other_layers": 5,
+        "primary_total": 14433,
+        "serial_total": 1631,
+        "mean_primary": 21.225,
+        "mean_requests": 23.6235,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E04": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E15": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      },
+      "ingress_service": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 15283,
+        "serial_total": 1666,
+        "mean_primary": 22.475,
+        "mean_requests": 24.925,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      },
+      "service": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 16405,
+        "serial_total": 1716,
+        "mean_primary": 24.125,
+        "mean_requests": 26.6485,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      },
+      "ingress": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 17629,
+        "serial_total": 1817,
+        "mean_primary": 25.925,
+        "mean_requests": 28.5971,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      },
+      "all_remaining": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 21063,
+        "serial_total": 2020,
+        "mean_primary": 30.975,
+        "mean_requests": 33.9456,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      },
+      "full40": {
+        "n": 680,
+        "exact": 674,
+        "abstained": 1,
+        "other_layers": 5,
+        "primary_total": 27200,
+        "serial_total": 2377,
+        "mean_primary": 40.0,
+        "mean_requests": 43.4956,
+        "incomplete_by_scenario": {
+          "E02": 1,
+          "E06": 1,
+          "E07": 1,
+          "E10": 1,
+          "E16": 1,
+          "E18": 1
+        }
+      }
+    }
+  },
+  "masking_double_loss": {
+    "losses_per_trial": 2,
+    "trials": 13260,
+    "ingress_service_vs_full40_exact_disagreements": 0,
+    "ingress_service_vs_full40_request_reduction_pct": 39.47,
+    "disagree_examples": [],
+    "strategies": {
+      "paired21": {
+        "n": 13260,
+        "exact": 12709,
+        "abstained": 122,
+        "other_layers": 429,
+        "primary_total": 278460,
+        "serial_total": 30723,
+        "mean_primary": 21.0,
+        "mean_requests": 23.317,
+        "incomplete_by_scenario": {
+          "E01": 1,
+          "E02": 39,
+          "E04": 39,
+          "E06": 77,
+          "E07": 77,
+          "E08": 2,
+          "E09": 40,
+          "E10": 77,
+          "E12": 2,
+          "E13": 1,
+          "E15": 39,
+          "E16": 77,
+          "E17": 40,
+          "E18": 40
+        }
+      },
+      "sibling": {
+        "n": 13260,
+        "exact": 12935,
+        "abstained": 117,
+        "other_layers": 208,
+        "primary_total": 284427,
+        "serial_total": 31594,
+        "mean_primary": 21.45,
+        "mean_requests": 23.8327,
+        "incomplete_by_scenario": {
+          "E01": 1,
+          "E02": 39,
+          "E04": 38,
+          "E06": 40,
+          "E07": 40,
+          "E08": 2,
+          "E09": 2,
+          "E10": 40,
+          "E12": 2,
+          "E15": 39,
+          "E16": 40,
+          "E17": 2,
+          "E18": 40
+        }
+      },
+      "ingress_service": {
+        "n": 13260,
+        "exact": 13024,
+        "abstained": 39,
+        "other_layers": 197,
+        "primary_total": 315877,
+        "serial_total": 32930,
+        "mean_primary": 23.8218,
+        "mean_requests": 26.3052,
+        "incomplete_by_scenario": {
+          "E02": 39,
+          "E06": 39,
+          "E07": 39,
+          "E09": 2,
+          "E10": 39,
+          "E16": 38,
+          "E17": 1,
+          "E18": 39
+        }
+      },
+      "full40": {
+        "n": 13260,
+        "exact": 13024,
+        "abstained": 39,
+        "other_layers": 197,
+        "primary_total": 530400,
+        "serial_total": 45885,
+        "mean_primary": 40.0,
+        "mean_requests": 43.4604,
+        "incomplete_by_scenario": {
+          "E02": 39,
+          "E06": 39,
+          "E07": 39,
+          "E09": 2,
+          "E10": 39,
+          "E16": 38,
+          "E17": 1,
+          "E18": 39
+        }
+      }
+    }
+  }
+}

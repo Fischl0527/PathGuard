@@ -1,0 +1,1159 @@
+{
+  "run_id": "five-20261219T143213709393Z",
+  "started_utc": "2026-12-19T14:32:13.709393+00:00",
+  "finished_utc": "2026-12-19T14:35:29.992673+00:00",
+  "controls": {
+    "reference": {
+      "total_records": 40,
+      "valid_cases": 40,
+      "known_cases": 40,
+      "unknown_cases": 0,
+      "unknown_rate": 0.0,
+      "compliance_rate": 1.0,
+      "compliance_lower_bound": 1.0,
+      "leak_count": 0,
+      "leak_rate": 0.0,
+      "runtime_bypass_count": 0,
+      "false_deny_count": 0,
+      "false_deny_rate": 0.0,
+      "wrong_service_count": 0,
+      "comparable_dual_stack_pairs": 20,
+      "incomparable_dual_stack_pairs": 0,
+      "dual_stack_divergent_pairs": 0,
+      "dual_stack_divergence_rate": 0.0,
+      "divergent_pair_keys": []
+    },
+    "restored": {
+      "total_records": 40,
+      "valid_cases": 40,
+      "known_cases": 40,
+      "unknown_cases": 0,
+      "unknown_rate": 0.0,
+      "compliance_rate": 1.0,
+      "compliance_lower_bound": 1.0,
+      "leak_count": 0,
+      "leak_rate": 0.0,
+      "runtime_bypass_count": 0,
+      "false_deny_count": 0,
+      "false_deny_rate": 0.0,
+      "wrong_service_count": 0,
+      "comparable_dual_stack_pairs": 20,
+      "incomparable_dual_stack_pairs": 0,
+      "dual_stack_divergent_pairs": 0,
+      "dual_stack_divergence_rate": 0.0,
+      "divergent_pair_keys": []
+    },
+    "final": {
+      "total_records": 40,
+      "valid_cases": 40,
+      "known_cases": 40,
+      "unknown_cases": 0,
+      "unknown_rate": 0.0,
+      "compliance_rate": 1.0,
+      "compliance_lower_bound": 1.0,
+      "leak_count": 0,
+      "leak_rate": 0.0,
+      "runtime_bypass_count": 0,
+      "false_deny_count": 0,
+      "false_deny_rate": 0.0,
+      "wrong_service_count": 0,
+      "comparable_dual_stack_pairs": 20,
+      "incomparable_dual_stack_pairs": 0,
+      "dual_stack_divergent_pairs": 0,
+      "dual_stack_divergence_rate": 0.0,
+      "divergent_pair_keys": []
+    }
+  },
+  "cases_per_scenario": 40,
+  "summary": {
+    "total_scenarios": 18,
+    "top1_accuracy": 1.0,
+    "exact_match_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "avg_parallel_detect_ms": 1840.98,
+    "avg_serial_probe_ms": 6884.43,
+    "avg_diag_engine_ms": 1.22
+  },
+  "summary_e01_e14": {
+    "total_scenarios": 14,
+    "top1_accuracy": 1.0,
+    "exact_match_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "avg_parallel_detect_ms": 1909.4,
+    "avg_serial_probe_ms": 6662.84,
+    "avg_diag_engine_ms": 1.16
+  },
+  "summary_e01_e14_orig_threshold": {
+    "total_scenarios": 14,
+    "top1_accuracy": 1.0,
+    "exact_match_accuracy": 0.8571,
+    "macro_precision": 1.0,
+    "macro_recall": 0.9286,
+    "macro_f1": 0.9524,
+    "avg_parallel_detect_ms": 1909.4,
+    "avg_serial_probe_ms": 6662.84,
+    "avg_diag_engine_ms": 1.16
+  },
+  "summary_e15_e18_holdout": {
+    "total_scenarios": 4,
+    "top1_accuracy": 1.0,
+    "exact_match_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "avg_parallel_detect_ms": 1601.52,
+    "avg_serial_probe_ms": 7660.0,
+    "avg_diag_engine_ms": 1.42
+  },
+  "scenarios": [
+    {
+      "scenario_id": "E01",
+      "category": "unseen_single",
+      "base_predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.925,
+        "compliance_lower_bound": 0.925,
+        "leak_count": 3,
+        "leak_rate": 0.125,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.15,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:admin",
+          "internal_client:direct_ip:admin",
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "description": "Unseen: IPv6 ULA /48 prefix too wide on origin admin 8083",
+      "true_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "top1": "firewall_ipv6_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1874.33,
+      "serial_probe_ms": 3458.09,
+      "diag_engine_ms": 0.63,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E02",
+      "category": "unseen_single",
+      "base_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.975,
+        "compliance_lower_bound": 0.975,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 1,
+        "false_deny_rate": 0.0625,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.05,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:public"
+        ]
+      },
+      "description": "Unseen: Edge forward drops authorized_admin IPv4 to direct public 8081",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1671.03,
+      "serial_probe_ms": 1404.23,
+      "diag_engine_ms": 0.54,
+      "serial_cases_probed": 1
+    },
+    {
+      "scenario_id": "E03",
+      "category": "unseen_single",
+      "base_predicted_layers": [],
+      "base_exact_match": false,
+      "base_top1_hit": false,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9,
+        "compliance_lower_bound": 0.9,
+        "leak_count": 4,
+        "leak_rate": 0.1667,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Unseen: Nginx admin overlay drops X-Admin-Token check (token still required by intent)",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1892.3,
+      "serial_probe_ms": 4170.28,
+      "diag_engine_ms": 0.85,
+      "serial_cases_probed": 4
+    },
+    {
+      "scenario_id": "E04",
+      "category": "unseen_single",
+      "base_predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.925,
+        "compliance_lower_bound": 0.925,
+        "leak_count": 3,
+        "leak_rate": 0.125,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.15,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:backend",
+          "internal_client:direct_ip:backend",
+          "public_client:direct_ip:backend"
+        ]
+      },
+      "description": "Unseen: Rule order Shadowing on IPv6 (/32 accept shadows /128 drop on 8082)",
+      "true_layers": [
+        "firewall_rule_order"
+      ],
+      "predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "orig_predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1704.17,
+      "serial_probe_ms": 2671.96,
+      "diag_engine_ms": 0.68,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E05",
+      "category": "unseen_single",
+      "base_predicted_layers": [
+        "service_binding"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.75,
+        "compliance_lower_bound": 0.75,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 10,
+        "false_deny_rate": 0.625,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Unseen: Public service binds loopback 127.0.0.1 only, breaking all proxy & direct",
+      "true_layers": [
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1907.93,
+      "serial_probe_ms": 9200.26,
+      "diag_engine_ms": 1.28,
+      "serial_cases_probed": 10
+    },
+    {
+      "scenario_id": "E06",
+      "category": "multi_fault",
+      "base_predicted_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.825,
+        "compliance_lower_bound": 0.825,
+        "leak_count": 1,
+        "leak_rate": 0.0417,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 6,
+        "false_deny_rate": 0.375,
+        "wrong_service_count": 6,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.05,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "description": "Compound: IPv6 admin leak (origin) + Nginx public proxy misrouted to backend",
+      "true_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1795.93,
+      "serial_probe_ms": 6483.93,
+      "diag_engine_ms": 1.28,
+      "serial_cases_probed": 7
+    },
+    {
+      "scenario_id": "E07",
+      "category": "multi_fault",
+      "base_predicted_layers": [
+        "nat_forward_bypass",
+        "service_binding"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.875,
+        "compliance_lower_bound": 0.875,
+        "leak_count": 1,
+        "leak_rate": 0.0417,
+        "runtime_bypass_count": 1,
+        "false_deny_count": 4,
+        "false_deny_rate": 0.25,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.05,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "description": "Compound: NAT DNAT bypass on 8083 + backend loopback bind 127.0.0.1",
+      "true_layers": [
+        "nat_forward_bypass",
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "nat_forward_bypass",
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "nat_forward_bypass"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1793.28,
+      "serial_probe_ms": 4608.34,
+      "diag_engine_ms": 1.35,
+      "serial_cases_probed": 5
+    },
+    {
+      "scenario_id": "E08",
+      "category": "multi_fault",
+      "base_predicted_layers": [
+        "firewall_ipv6_policy",
+        "firewall_rule_order"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.725,
+        "compliance_lower_bound": 0.725,
+        "leak_count": 3,
+        "leak_rate": 0.125,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 8,
+        "false_deny_rate": 0.5,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 11,
+        "dual_stack_divergence_rate": 0.55,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:backend",
+          "authorized_admin:direct_ip:public",
+          "authorized_admin:proxy_overlay:admin",
+          "authorized_admin:proxy_overlay:backend",
+          "authorized_admin:proxy_overlay:public",
+          "internal_client:direct_ip:backend",
+          "internal_client:direct_ip:public",
+          "internal_client:proxy_overlay:backend",
+          "internal_client:proxy_overlay:public",
+          "public_client:direct_ip:backend",
+          "public_client:proxy_overlay:public"
+        ]
+      },
+      "description": "Compound: Rule order Shadowing on 8082 + ICMPv6 ND drop breaking IPv6",
+      "true_layers": [
+        "firewall_rule_order",
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "firewall_rule_order"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy",
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1904.56,
+      "serial_probe_ms": 13463.81,
+      "diag_engine_ms": 2.16,
+      "serial_cases_probed": 11
+    },
+    {
+      "scenario_id": "E09",
+      "category": "multi_fault",
+      "base_predicted_layers": [
+        "firewall_ipv4_policy",
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9,
+        "compliance_lower_bound": 0.9,
+        "leak_count": 2,
+        "leak_rate": 0.0833,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 2,
+        "false_deny_rate": 0.125,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Compound: Nginx missing deny all on 8092 + edge iif_adm drop on 8093",
+      "true_layers": [
+        "reverse_proxy_config",
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy",
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2547.54,
+      "serial_probe_ms": 5052.87,
+      "diag_engine_ms": 1.63,
+      "serial_cases_probed": 4
+    },
+    {
+      "scenario_id": "E10",
+      "category": "multi_fault",
+      "base_predicted_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.825,
+        "compliance_lower_bound": 0.825,
+        "leak_count": 1,
+        "leak_rate": 0.0417,
+        "runtime_bypass_count": 1,
+        "false_deny_count": 6,
+        "false_deny_rate": 0.375,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 1,
+        "dual_stack_divergence_rate": 0.05,
+        "divergent_pair_keys": [
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "description": "Compound: NAT IPv6 DNAT bypass on 8083 + Nginx real_ip $remote_addr mismatch",
+      "true_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1672.74,
+      "serial_probe_ms": 6391.31,
+      "diag_engine_ms": 1.35,
+      "serial_cases_probed": 7
+    },
+    {
+      "scenario_id": "E11",
+      "category": "network_fault",
+      "base_predicted_layers": [
+        "service_binding"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 0,
+        "unknown_cases": 40,
+        "unknown_rate": 1.0,
+        "compliance_rate": 0.0,
+        "compliance_lower_bound": 0.0,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 0,
+        "incomparable_dual_stack_pairs": 20,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Failure: Origin mock services stopped (health check fails -> UNKNOWN, not false DENY)",
+      "true_layers": [
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1916.14,
+      "serial_probe_ms": 0.0,
+      "diag_engine_ms": 0.03,
+      "serial_cases_probed": 0
+    },
+    {
+      "scenario_id": "E12",
+      "category": "network_fault",
+      "base_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.7,
+        "compliance_lower_bound": 0.7,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 12,
+        "false_deny_rate": 0.75,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Failure: Edge Nginx proxy stopped (proxy_overlay refused while direct_ip intact)",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1874.26,
+      "serial_probe_ms": 11117.56,
+      "diag_engine_ms": 1.96,
+      "serial_cases_probed": 12
+    },
+    {
+      "scenario_id": "E13",
+      "category": "network_fault",
+      "base_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.9,
+        "compliance_lower_bound": 0.9,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 4,
+        "false_deny_rate": 0.25,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Failure: Edge forward chain policy drop (total origin link blackhole)",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2023.03,
+      "serial_probe_ms": 5952.1,
+      "diag_engine_ms": 0.55,
+      "serial_cases_probed": 4
+    },
+    {
+      "scenario_id": "E14",
+      "category": "network_fault",
+      "base_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.6,
+        "compliance_lower_bound": 0.6,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 16,
+        "false_deny_rate": 1.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Failure: Origin drops all eth0 ingress (host network isolation fault)",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2154.37,
+      "serial_probe_ms": 19305.04,
+      "diag_engine_ms": 1.95,
+      "serial_cases_probed": 16
+    },
+    {
+      "scenario_id": "E15",
+      "category": "holdout_unseen",
+      "base_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.925,
+        "compliance_lower_bound": 0.925,
+        "leak_count": 0,
+        "leak_rate": 0.0,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 3,
+        "false_deny_rate": 0.1875,
+        "wrong_service_count": 3,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.15,
+        "divergent_pair_keys": [
+          "authorized_admin:proxy_overlay:public",
+          "internal_client:proxy_overlay:public",
+          "public_client:proxy_overlay:public"
+        ]
+      },
+      "description": "Holdout: IPv6-only Nginx public proxy (:8091) misrouted to admin (:8083) while IPv4 intact",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1816.32,
+      "serial_probe_ms": 2155.02,
+      "diag_engine_ms": 0.84,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E16",
+      "category": "holdout_multi",
+      "base_predicted_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.7,
+        "compliance_lower_bound": 0.7,
+        "leak_count": 8,
+        "leak_rate": 0.3333,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 4,
+        "false_deny_rate": 0.25,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 0,
+        "dual_stack_divergence_rate": 0.0,
+        "divergent_pair_keys": []
+      },
+      "description": "Holdout Compound: Origin input policy accept + backend loopback bind 127.0.0.1",
+      "true_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1072.49,
+      "serial_probe_ms": 12379.8,
+      "diag_engine_ms": 1.4,
+      "serial_cases_probed": 12
+    },
+    {
+      "scenario_id": "E17",
+      "category": "holdout_multi",
+      "base_predicted_layers": [
+        "firewall_rule_order",
+        "reverse_proxy_config"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.875,
+        "compliance_lower_bound": 0.875,
+        "leak_count": 5,
+        "leak_rate": 0.2083,
+        "runtime_bypass_count": 0,
+        "false_deny_count": 0,
+        "false_deny_rate": 0.0,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 3,
+        "dual_stack_divergence_rate": 0.15,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:admin",
+          "internal_client:direct_ip:admin",
+          "public_client:direct_ip:admin"
+        ]
+      },
+      "description": "Holdout Compound: IPv6 rule order Shadowing on 8083 + Nginx missing deny all on 8092",
+      "true_layers": [
+        "firewall_rule_order",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "firewall_rule_order",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1651.07,
+      "serial_probe_ms": 5247.39,
+      "diag_engine_ms": 1.46,
+      "serial_cases_probed": 5
+    },
+    {
+      "scenario_id": "E18",
+      "category": "holdout_multi",
+      "base_predicted_layers": [
+        "firewall_ipv6_policy",
+        "nat_forward_bypass"
+      ],
+      "base_exact_match": true,
+      "base_top1_hit": true,
+      "measurement": {
+        "total_records": 40,
+        "valid_cases": 40,
+        "known_cases": 40,
+        "unknown_cases": 0,
+        "unknown_rate": 0.0,
+        "compliance_rate": 0.775,
+        "compliance_lower_bound": 0.775,
+        "leak_count": 1,
+        "leak_rate": 0.0417,
+        "runtime_bypass_count": 1,
+        "false_deny_count": 8,
+        "false_deny_rate": 0.5,
+        "wrong_service_count": 0,
+        "comparable_dual_stack_pairs": 20,
+        "incomparable_dual_stack_pairs": 0,
+        "dual_stack_divergent_pairs": 9,
+        "dual_stack_divergence_rate": 0.45,
+        "divergent_pair_keys": [
+          "authorized_admin:direct_ip:public",
+          "authorized_admin:proxy_overlay:admin",
+          "authorized_admin:proxy_overlay:backend",
+          "authorized_admin:proxy_overlay:public",
+          "internal_client:direct_ip:public",
+          "internal_client:proxy_overlay:backend",
+          "internal_client:proxy_overlay:public",
+          "public_client:direct_ip:backend",
+          "public_client:proxy_overlay:public"
+        ]
+      },
+      "description": "Holdout Compound: IPv4 NAT prerouting DNAT bypass on 8082 + origin ICMPv6 ND drop",
+      "true_layers": [
+        "nat_forward_bypass",
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "nat_forward_bypass"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy",
+        "nat_forward_bypass"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1866.19,
+      "serial_probe_ms": 10857.79,
+      "diag_engine_ms": 1.99,
+      "serial_cases_probed": 9
+    }
+  ]
+}

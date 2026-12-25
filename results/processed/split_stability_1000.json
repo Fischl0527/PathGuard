@@ -1,0 +1,38 @@
+{
+  "repeats": 1000,
+  "budget": 28,
+  "seed_range": [
+    20261225,
+    20262224
+  ],
+  "original_4fold": {
+    "risk_weighted": 0.977778,
+    "wg_weighted": 0.925992,
+    "delta_weighted": 0.051786,
+    "risk_unweighted": 0.925,
+    "wg_unweighted": 0.875,
+    "delta_unweighted": 0.05
+  },
+  "mean_risk_weighted": 0.970425,
+  "mean_wg_weighted": 0.937051,
+  "mean_risk_unweighted": 0.908475,
+  "mean_wg_unweighted": 0.872475,
+  "delta_weighted": {
+    "mean": 0.033374,
+    "p05": 0.0,
+    "median": 0.036647,
+    "p95": 0.055789,
+    "win": 944,
+    "tie": 27,
+    "loss": 29
+  },
+  "delta_unweighted": {
+    "mean": 0.036,
+    "p05": -0.025,
+    "median": 0.05,
+    "p95": 0.075,
+    "win": 801,
+    "tie": 97,
+    "loss": 102
+  }
+}

@@ -1,0 +1,1458 @@
+{
+  "run_id": "iso-20261219T145010Z",
+  "executed_at_utc": "2026-12-19T14:56:57Z",
+  "rounds": 3,
+  "round_seeds": [
+    202601,
+    202602,
+    202603
+  ],
+  "scenarios_count": 48,
+  "cases_per_scenario": 36,
+  "total_probes": 5184,
+  "timeout_sec": 0.5,
+  "concurrency_per_client": 4,
+  "elapsed_sec": 406.9,
+  "round_summaries": [
+    {
+      "round": 1,
+      "scenario_id": "M20",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M23",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M03",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M10",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C06",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M01",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M26",
+      "compliance_rate": 0.9167,
+      "leak_count": 0,
+      "false_deny_count": 3,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M24",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C04",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M30",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C07",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M18",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M12",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M07",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M16",
+      "compliance_rate": 0.8056,
+      "leak_count": 7,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 7,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C02",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M27",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M08",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M02",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M25",
+      "compliance_rate": 0.7778,
+      "leak_count": 0,
+      "false_deny_count": 8,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 8,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M05",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M32",
+      "compliance_rate": 0.8889,
+      "leak_count": 4,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M19",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C08",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M28",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M39",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M15",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M33",
+      "compliance_rate": 0.8889,
+      "leak_count": 0,
+      "false_deny_count": 4,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M14",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M17",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M04",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M09",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M38",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C03",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M37",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M13",
+      "compliance_rate": 0.6389,
+      "leak_count": 13,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M31",
+      "compliance_rate": 0.9444,
+      "leak_count": 2,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M35",
+      "compliance_rate": 0.8611,
+      "leak_count": 0,
+      "false_deny_count": 5,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 5,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M29",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M21",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M40",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M06",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M36",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M22",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M11",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "M34",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C05",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 1,
+      "scenario_id": "C01",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M37",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M19",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M21",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M07",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M24",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M31",
+      "compliance_rate": 0.9444,
+      "leak_count": 2,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C06",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M08",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C04",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M13",
+      "compliance_rate": 0.6389,
+      "leak_count": 13,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M40",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M30",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M03",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C08",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M02",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M18",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C05",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M32",
+      "compliance_rate": 0.8889,
+      "leak_count": 4,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C03",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C02",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M04",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M11",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M22",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M28",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M05",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M29",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M27",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M26",
+      "compliance_rate": 0.9167,
+      "leak_count": 0,
+      "false_deny_count": 3,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M17",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C07",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M25",
+      "compliance_rate": 0.7778,
+      "leak_count": 0,
+      "false_deny_count": 8,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 8,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M15",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M10",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M33",
+      "compliance_rate": 0.8889,
+      "leak_count": 0,
+      "false_deny_count": 4,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M34",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M20",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M38",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M16",
+      "compliance_rate": 0.8056,
+      "leak_count": 7,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 7,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M36",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M09",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M12",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M39",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M35",
+      "compliance_rate": 0.8611,
+      "leak_count": 0,
+      "false_deny_count": 5,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 5,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M01",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M06",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "C01",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M14",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 2,
+      "scenario_id": "M23",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M06",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M33",
+      "compliance_rate": 0.8889,
+      "leak_count": 0,
+      "false_deny_count": 4,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C04",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M05",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C02",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M16",
+      "compliance_rate": 0.8056,
+      "leak_count": 7,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 7,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M39",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M02",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M01",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M24",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M17",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M18",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M23",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M28",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M35",
+      "compliance_rate": 0.8611,
+      "leak_count": 0,
+      "false_deny_count": 5,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 5,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M31",
+      "compliance_rate": 0.9444,
+      "leak_count": 2,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C07",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M34",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M27",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C08",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M40",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M04",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M25",
+      "compliance_rate": 0.7778,
+      "leak_count": 0,
+      "false_deny_count": 8,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 8,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C01",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M19",
+      "compliance_rate": 0.9722,
+      "leak_count": 0,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M09",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M36",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M26",
+      "compliance_rate": 0.9167,
+      "leak_count": 0,
+      "false_deny_count": 3,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M03",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M07",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M32",
+      "compliance_rate": 0.8889,
+      "leak_count": 4,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M10",
+      "compliance_rate": 0.9444,
+      "leak_count": 1,
+      "false_deny_count": 1,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 2,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M38",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M13",
+      "compliance_rate": 0.6389,
+      "leak_count": 13,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M37",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 1,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M11",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M21",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M15",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M08",
+      "compliance_rate": 0.9167,
+      "leak_count": 3,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 3,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M14",
+      "compliance_rate": 0.7778,
+      "leak_count": 8,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C05",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M20",
+      "compliance_rate": 0.8333,
+      "leak_count": 6,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M12",
+      "compliance_rate": 0.9722,
+      "leak_count": 1,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 1,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M30",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C03",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M22",
+      "compliance_rate": 0.9444,
+      "leak_count": 0,
+      "false_deny_count": 2,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "M29",
+      "compliance_rate": 0.8333,
+      "leak_count": 0,
+      "false_deny_count": 6,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    },
+    {
+      "round": 3,
+      "scenario_id": "C06",
+      "compliance_rate": 1.0,
+      "leak_count": 0,
+      "false_deny_count": 0,
+      "runtime_bypass_count": 0,
+      "dual_stack_divergent_pairs": 0,
+      "unknown_cases": 0
+    }
+  ]
+}

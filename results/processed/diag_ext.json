@@ -1,0 +1,587 @@
+{
+  "summary": {
+    "total_scenarios": 18,
+    "top1_accuracy": 0.9444,
+    "exact_match_accuracy": 0.9444,
+    "macro_precision": 0.9444,
+    "macro_recall": 0.9444,
+    "macro_f1": 0.9444,
+    "avg_parallel_detect_ms": 1946.63,
+    "avg_serial_probe_ms": 6495.61,
+    "avg_diag_engine_ms": 1.16
+  },
+  "summary_e01_e14": {
+    "total_scenarios": 14,
+    "top1_accuracy": 0.9286,
+    "exact_match_accuracy": 0.9286,
+    "macro_precision": 0.9286,
+    "macro_recall": 0.9286,
+    "macro_f1": 0.9286,
+    "avg_parallel_detect_ms": 1998.85,
+    "avg_serial_probe_ms": 6249.81,
+    "avg_diag_engine_ms": 1.09
+  },
+  "summary_e01_e14_orig_threshold": {
+    "total_scenarios": 14,
+    "top1_accuracy": 0.9286,
+    "exact_match_accuracy": 0.7857,
+    "macro_precision": 0.9286,
+    "macro_recall": 0.8571,
+    "macro_f1": 0.881,
+    "avg_parallel_detect_ms": 1998.85,
+    "avg_serial_probe_ms": 6249.81,
+    "avg_diag_engine_ms": 1.09
+  },
+  "summary_e15_e18_holdout": {
+    "total_scenarios": 4,
+    "top1_accuracy": 1.0,
+    "exact_match_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "avg_parallel_detect_ms": 1763.86,
+    "avg_serial_probe_ms": 7355.91,
+    "avg_diag_engine_ms": 1.37
+  },
+  "scenarios": [
+    {
+      "scenario_id": "E01",
+      "category": "unseen_single",
+      "description": "Unseen: IPv6 ULA /48 prefix too wide on origin admin 8083",
+      "true_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy"
+      ],
+      "top1": "firewall_ipv6_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1931.31,
+      "serial_probe_ms": 2785.59,
+      "diag_engine_ms": 0.6,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E02",
+      "category": "unseen_single",
+      "description": "Unseen: Edge forward drops authorized_admin IPv4 to direct public 8081",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2234.58,
+      "serial_probe_ms": 1680.85,
+      "diag_engine_ms": 0.61,
+      "serial_cases_probed": 1
+    },
+    {
+      "scenario_id": "E03",
+      "category": "unseen_single",
+      "description": "Unseen: Nginx admin overlay drops X-Admin-Token check (token still required by intent)",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [],
+      "orig_predicted_layers": [],
+      "top1": null,
+      "top1_hit": false,
+      "exact_match": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "orig_exact_match": false,
+      "orig_precision": 0.0,
+      "orig_recall": 0.0,
+      "orig_f1": 0.0,
+      "abstained": true,
+      "parallel_detect_ms": 2017.64,
+      "serial_probe_ms": 0.0,
+      "diag_engine_ms": 0.03,
+      "serial_cases_probed": 0
+    },
+    {
+      "scenario_id": "E04",
+      "category": "unseen_single",
+      "description": "Unseen: Rule order Shadowing on IPv6 (/32 accept shadows /128 drop on 8082)",
+      "true_layers": [
+        "firewall_rule_order"
+      ],
+      "predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "orig_predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2009.82,
+      "serial_probe_ms": 2646.26,
+      "diag_engine_ms": 0.69,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E05",
+      "category": "unseen_single",
+      "description": "Unseen: Public service binds loopback 127.0.0.1 only, breaking all proxy & direct",
+      "true_layers": [
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2013.21,
+      "serial_probe_ms": 8851.72,
+      "diag_engine_ms": 1.34,
+      "serial_cases_probed": 10
+    },
+    {
+      "scenario_id": "E06",
+      "category": "multi_fault",
+      "description": "Compound: IPv6 admin leak (origin) + Nginx public proxy misrouted to backend",
+      "true_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1825.36,
+      "serial_probe_ms": 7498.53,
+      "diag_engine_ms": 1.29,
+      "serial_cases_probed": 7
+    },
+    {
+      "scenario_id": "E07",
+      "category": "multi_fault",
+      "description": "Compound: NAT DNAT bypass on 8083 + backend loopback bind 127.0.0.1",
+      "true_layers": [
+        "nat_forward_bypass",
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "nat_forward_bypass",
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "nat_forward_bypass"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1967.37,
+      "serial_probe_ms": 4919.18,
+      "diag_engine_ms": 1.27,
+      "serial_cases_probed": 5
+    },
+    {
+      "scenario_id": "E08",
+      "category": "multi_fault",
+      "description": "Compound: Rule order Shadowing on 8082 + ICMPv6 ND drop breaking IPv6",
+      "true_layers": [
+        "firewall_rule_order",
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "firewall_rule_order"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy",
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1854.48,
+      "serial_probe_ms": 12977.76,
+      "diag_engine_ms": 2.1,
+      "serial_cases_probed": 11
+    },
+    {
+      "scenario_id": "E09",
+      "category": "multi_fault",
+      "description": "Compound: Nginx missing deny all on 8092 + edge iif_adm drop on 8093",
+      "true_layers": [
+        "reverse_proxy_config",
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy",
+        "reverse_proxy_config"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1771.29,
+      "serial_probe_ms": 4886.76,
+      "diag_engine_ms": 1.52,
+      "serial_cases_probed": 4
+    },
+    {
+      "scenario_id": "E10",
+      "category": "multi_fault",
+      "description": "Compound: NAT IPv6 DNAT bypass on 8083 + Nginx real_ip $remote_addr mismatch",
+      "true_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "nat_forward_bypass",
+        "reverse_proxy_config"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1867.55,
+      "serial_probe_ms": 6643.28,
+      "diag_engine_ms": 1.47,
+      "serial_cases_probed": 7
+    },
+    {
+      "scenario_id": "E11",
+      "category": "network_fault",
+      "description": "Failure: Origin mock services stopped (health check fails -> UNKNOWN, not false DENY)",
+      "true_layers": [
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2131.41,
+      "serial_probe_ms": 0.0,
+      "diag_engine_ms": 0.04,
+      "serial_cases_probed": 0
+    },
+    {
+      "scenario_id": "E12",
+      "category": "network_fault",
+      "description": "Failure: Edge Nginx proxy stopped (proxy_overlay refused while direct_ip intact)",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2021.32,
+      "serial_probe_ms": 11255.81,
+      "diag_engine_ms": 1.84,
+      "serial_cases_probed": 12
+    },
+    {
+      "scenario_id": "E13",
+      "category": "network_fault",
+      "description": "Failure: Edge forward chain policy drop (total origin link blackhole)",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2076.3,
+      "serial_probe_ms": 4845.24,
+      "diag_engine_ms": 0.57,
+      "serial_cases_probed": 4
+    },
+    {
+      "scenario_id": "E14",
+      "category": "network_fault",
+      "description": "Failure: Origin drops all eth0 ingress (host network isolation fault)",
+      "true_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy"
+      ],
+      "top1": "firewall_ipv4_policy",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2262.28,
+      "serial_probe_ms": 18506.42,
+      "diag_engine_ms": 1.93,
+      "serial_cases_probed": 16
+    },
+    {
+      "scenario_id": "E15",
+      "category": "holdout_unseen",
+      "description": "Holdout: IPv6-only Nginx public proxy (:8091) misrouted to admin (:8083) while IPv4 intact",
+      "true_layers": [
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "reverse_proxy_config"
+      ],
+      "top1": "reverse_proxy_config",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 2000.02,
+      "serial_probe_ms": 3412.97,
+      "diag_engine_ms": 0.84,
+      "serial_cases_probed": 3
+    },
+    {
+      "scenario_id": "E16",
+      "category": "holdout_multi",
+      "description": "Holdout Compound: Origin input policy accept + backend loopback bind 127.0.0.1",
+      "true_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "predicted_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv4_policy",
+        "service_binding"
+      ],
+      "top1": "service_binding",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1138.66,
+      "serial_probe_ms": 10434.69,
+      "diag_engine_ms": 1.29,
+      "serial_cases_probed": 12
+    },
+    {
+      "scenario_id": "E17",
+      "category": "holdout_multi",
+      "description": "Holdout Compound: IPv6 rule order Shadowing on 8083 + Nginx missing deny all on 8092",
+      "true_layers": [
+        "firewall_rule_order",
+        "reverse_proxy_config"
+      ],
+      "predicted_layers": [
+        "firewall_rule_order",
+        "reverse_proxy_config"
+      ],
+      "orig_predicted_layers": [
+        "firewall_rule_order"
+      ],
+      "top1": "firewall_rule_order",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": false,
+      "orig_precision": 1.0,
+      "orig_recall": 0.5,
+      "orig_f1": 0.6667,
+      "abstained": false,
+      "parallel_detect_ms": 1949.37,
+      "serial_probe_ms": 4491.18,
+      "diag_engine_ms": 1.4,
+      "serial_cases_probed": 5
+    },
+    {
+      "scenario_id": "E18",
+      "category": "holdout_multi",
+      "description": "Holdout Compound: IPv4 NAT prerouting DNAT bypass on 8082 + origin ICMPv6 ND drop",
+      "true_layers": [
+        "nat_forward_bypass",
+        "firewall_ipv6_policy"
+      ],
+      "predicted_layers": [
+        "firewall_ipv6_policy",
+        "nat_forward_bypass"
+      ],
+      "orig_predicted_layers": [
+        "firewall_ipv6_policy",
+        "nat_forward_bypass"
+      ],
+      "top1": "nat_forward_bypass",
+      "top1_hit": true,
+      "exact_match": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "orig_exact_match": true,
+      "orig_precision": 1.0,
+      "orig_recall": 1.0,
+      "orig_f1": 1.0,
+      "abstained": false,
+      "parallel_detect_ms": 1967.4,
+      "serial_probe_ms": 11084.81,
+      "diag_engine_ms": 1.96,
+      "serial_cases_probed": 9
+    }
+  ]
+}

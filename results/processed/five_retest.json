@@ -1,0 +1,265 @@
+{
+  "extension": {
+    "original_matches": 17,
+    "extended_matches": 18,
+    "top1": 18,
+    "changed": [
+      "E03"
+    ],
+    "serial": 116,
+    "fixes": {
+      "M01": [
+        39,
+        40
+      ],
+      "M17": [
+        37,
+        40
+      ],
+      "M29": [
+        34,
+        40
+      ],
+      "M37": [
+        39,
+        40
+      ]
+    },
+    "controls": [
+      "reference",
+      "restored",
+      "final"
+    ],
+    "rows": 1160
+  },
+  "comparison": {
+    "main": {
+      "run_id": "iso-20261219T145010Z",
+      "requests": 5184,
+      "elapsed_sec": 406.9,
+      "cases": 36,
+      "rounds": [
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 260,
+            "internal_client": 174,
+            "authorized_admin": 174
+          },
+          "status": {
+            "CONFORMANT": 1600,
+            "INTENT_LEAK": 79,
+            "INTENT_FALSE_DENY": 33,
+            "WRONG_SERVICE": 12,
+            "RUNTIME_BYPASS": 4
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 260,
+            "internal_client": 174,
+            "authorized_admin": 174
+          },
+          "status": {
+            "CONFORMANT": 1600,
+            "RUNTIME_BYPASS": 4,
+            "INTENT_FALSE_DENY": 33,
+            "INTENT_LEAK": 79,
+            "WRONG_SERVICE": 12
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 260,
+            "internal_client": 174,
+            "authorized_admin": 174
+          },
+          "status": {
+            "CONFORMANT": 1600,
+            "INTENT_LEAK": 79,
+            "INTENT_FALSE_DENY": 33,
+            "RUNTIME_BYPASS": 4,
+            "WRONG_SERVICE": 12
+          }
+        }
+      ],
+      "changes": {
+        "diff_status": 0,
+        "observed": 0,
+        "predicted": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "expected": 0
+      },
+      "workers": {
+        "public_client": 4,
+        "internal_client": 4,
+        "authorized_admin": 4
+      },
+      "total_request_sec": 983.232,
+      "timeouts": 1824,
+      "median_ms": 7.85,
+      "p95_ms": 563.85
+    },
+    "short": {
+      "run_id": "iso-20261219T152656Z",
+      "requests": 2304,
+      "elapsed_sec": 398.86,
+      "cases": 16,
+      "rounds": [
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "INTENT_LEAK": 48,
+            "INTENT_FALSE_DENY": 13,
+            "WRONG_SERVICE": 2,
+            "RUNTIME_BYPASS": 4
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "RUNTIME_BYPASS": 4,
+            "INTENT_FALSE_DENY": 13,
+            "INTENT_LEAK": 48,
+            "WRONG_SERVICE": 2
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "INTENT_LEAK": 48,
+            "INTENT_FALSE_DENY": 13,
+            "RUNTIME_BYPASS": 4,
+            "WRONG_SERVICE": 2
+          }
+        }
+      ],
+      "changes": {
+        "diff_status": 0,
+        "observed": 0,
+        "predicted": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "expected": 0
+      },
+      "workers": {
+        "public_client": 4,
+        "internal_client": 4,
+        "authorized_admin": 4
+      },
+      "total_request_sec": 636.38,
+      "timeouts": 1170,
+      "median_ms": 500.68,
+      "p95_ms": 583.53
+    },
+    "balanced": {
+      "run_id": "iso-20261219T153337Z",
+      "requests": 2304,
+      "elapsed_sec": 346.34,
+      "cases": 16,
+      "rounds": [
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "INTENT_LEAK": 48,
+            "INTENT_FALSE_DENY": 13,
+            "WRONG_SERVICE": 2,
+            "RUNTIME_BYPASS": 4
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "RUNTIME_BYPASS": 4,
+            "INTENT_FALSE_DENY": 13,
+            "INTENT_LEAK": 48,
+            "WRONG_SERVICE": 2
+          }
+        },
+        {
+          "detected": 40,
+          "controls": 0,
+          "timeouts_by_role": {
+            "public_client": 259,
+            "internal_client": 87,
+            "authorized_admin": 44
+          },
+          "status": {
+            "CONFORMANT": 701,
+            "INTENT_LEAK": 48,
+            "INTENT_FALSE_DENY": 13,
+            "RUNTIME_BYPASS": 4,
+            "WRONG_SERVICE": 2
+          }
+        }
+      ],
+      "changes": {
+        "diff_status": 0,
+        "observed": 0,
+        "predicted": 0,
+        "tcp_status": 0,
+        "http_status": 0,
+        "response_service_id": 0,
+        "server_log_hit": 0,
+        "expected": 0
+      },
+      "workers": {
+        "public_client": 6,
+        "internal_client": 3,
+        "authorized_admin": 3
+      },
+      "total_request_sec": 630.513,
+      "timeouts": 1170,
+      "median_ms": 500.615,
+      "p95_ms": 583.54
+    },
+    "wall_time_reduction_pct": 1.98,
+    "vs_full_pct": 14.88,
+    "vs_short_pct": 13.17
+  }
+}

@@ -1,0 +1,1093 @@
+{
+  "run": "serial-20261220",
+  "scenarios": [
+    {
+      "scenario_id": "E01",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 3,
+        "seconds": 2.814636420996976,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy"
+        ],
+        "top1": "firewall_ipv6_policy",
+        "reasons": [
+          "deviation_isolated_to_ipv6_family",
+          "counter_hit_ipv6_rule:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 1,
+        "seconds": 1.0016464990039822,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy"
+        ],
+        "top1": "firewall_ipv6_policy",
+        "reasons": [
+          "deviation_isolated_to_ipv6_family",
+          "counter_hit_ipv6_rule:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E02",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 1,
+        "seconds": 1.2116349510033615,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "deviation_isolated_to_ipv4_family",
+          "counter_hit_ipv4_rule:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 1,
+        "seconds": 1.5278490409982624,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "deviation_isolated_to_ipv4_family",
+          "counter_hit_ipv4_rule:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E03",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 4,
+        "seconds": 3.8909424769954057,
+        "fallback_groups": 0,
+        "clusters": 2,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress",
+          "nginx_missing_admin_token_check"
+        ]
+      },
+      "adaptive": {
+        "probes": 2,
+        "seconds": 1.9945162990043173,
+        "fallback_groups": 0,
+        "clusters": 2,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress",
+          "nginx_missing_admin_token_check"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E04",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 3,
+        "seconds": 3.2394134310015943,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_rule_order"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 1,
+        "seconds": 1.4150616939878091,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_rule_order"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E05",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 10,
+        "seconds": 10.319191878996207,
+        "fallback_groups": 0,
+        "clusters": 4,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "runtime_socket_public_loopback_only_bind",
+          "proxy_502_zero_origin_log_with_bind_mismatch",
+          "direct_refused_with_bind_mismatch"
+        ]
+      },
+      "adaptive": {
+        "probes": 4,
+        "seconds": 3.903026043990394,
+        "fallback_groups": 0,
+        "clusters": 4,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "runtime_socket_public_loopback_only_bind",
+          "proxy_502_zero_origin_log_with_bind_mismatch",
+          "direct_refused_with_bind_mismatch"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E06",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 7,
+        "seconds": 7.3858430340042105,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "client_observed_wrong_service_id",
+          "nginx_wrong_upstream:8091->backend"
+        ]
+      },
+      "adaptive": {
+        "probes": 3,
+        "seconds": 3.1652078929910203,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "client_observed_wrong_service_id",
+          "nginx_wrong_upstream:8091->backend"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E07",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 5,
+        "seconds": 5.167435198993189,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "nat_forward_bypass",
+          "service_binding"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 3,
+        "seconds": 3.122704190987861,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "nat_forward_bypass",
+          "service_binding"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E08",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 11,
+        "seconds": 12.98118267999962,
+        "fallback_groups": 0,
+        "clusters": 5,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "possible_rule_order_conflict",
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 5,
+        "seconds": 6.055398943004548,
+        "fallback_groups": 0,
+        "clusters": 5,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "possible_rule_order_conflict",
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E09",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 4,
+        "seconds": 5.233376256990596,
+        "fallback_groups": 0,
+        "clusters": 4,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress",
+          "nginx_missing_deny_all:8092"
+        ]
+      },
+      "adaptive": {
+        "probes": 4,
+        "seconds": 5.389694570010761,
+        "fallback_groups": 0,
+        "clusters": 4,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress",
+          "nginx_missing_deny_all:8092"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E10",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 7,
+        "seconds": 6.967159472987987,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 3,
+        "seconds": 3.302057157008676,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E11",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 0,
+        "seconds": 8.924005669541657e-06,
+        "fallback_groups": 0,
+        "clusters": 0,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "target_service_health_check_failed"
+        ]
+      },
+      "adaptive": {
+        "probes": 0,
+        "seconds": 5.3440016927197576e-06,
+        "fallback_groups": 0,
+        "clusters": 0,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "target_service_health_check_failed"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E12",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 12,
+        "seconds": 10.594478399012587,
+        "fallback_groups": 0,
+        "clusters": 6,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress"
+        ]
+      },
+      "adaptive": {
+        "probes": 6,
+        "seconds": 6.961550054998952,
+        "fallback_groups": 0,
+        "clusters": 6,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "deviation_isolated_to_proxy_ingress"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E13",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 4,
+        "seconds": 5.632114560998161,
+        "fallback_groups": 0,
+        "clusters": 2,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "direct_ingress_dual_stack_deviation",
+          "nft_edge_forward_policy_drop"
+        ]
+      },
+      "adaptive": {
+        "probes": 4,
+        "seconds": 5.980242605000967,
+        "fallback_groups": 2,
+        "clusters": 2,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "direct_ingress_dual_stack_deviation",
+          "nft_edge_forward_policy_drop"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E14",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 16,
+        "seconds": 20.993649828000343,
+        "fallback_groups": 0,
+        "clusters": 8,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "multi_ingress_deviation",
+          "nft_origin_blanket_ingress_drop",
+          "counter_hit_origin_blanket_drop:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 8,
+        "seconds": 10.52894329999981,
+        "fallback_groups": 0,
+        "clusters": 8,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy"
+        ],
+        "top1": "firewall_ipv4_policy",
+        "reasons": [
+          "multi_ingress_deviation",
+          "nft_origin_blanket_ingress_drop",
+          "counter_hit_origin_blanket_drop:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E15",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 3,
+        "seconds": 2.4728943960071774,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "client_observed_wrong_service_id",
+          "nginx_wrong_upstream:8091->admin"
+        ]
+      },
+      "adaptive": {
+        "probes": 1,
+        "seconds": 0.7486885230027838,
+        "fallback_groups": 0,
+        "clusters": 1,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "reverse_proxy_config"
+        ],
+        "top1": "reverse_proxy_config",
+        "reasons": [
+          "client_observed_wrong_service_id",
+          "nginx_wrong_upstream:8091->admin"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E16",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 12,
+        "seconds": 10.696363608003594,
+        "fallback_groups": 0,
+        "clusters": 6,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "runtime_socket_backend_loopback_only_bind"
+        ]
+      },
+      "adaptive": {
+        "probes": 6,
+        "seconds": 5.629431629989995,
+        "fallback_groups": 0,
+        "clusters": 6,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ],
+        "top1": "service_binding",
+        "reasons": [
+          "runtime_socket_backend_loopback_only_bind"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E17",
+      "order": [
+        "exhaustive",
+        "adaptive"
+      ],
+      "exhaustive": {
+        "probes": 5,
+        "seconds": 4.5433886719984,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "possible_rule_order_conflict",
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 3,
+        "seconds": 2.572383140999591,
+        "fallback_groups": 0,
+        "clusters": 3,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ],
+        "top1": "firewall_rule_order",
+        "reasons": [
+          "possible_rule_order_conflict",
+          "static_rule_anomaly:Shadowing",
+          "counter_hit_anomalous_rule:+1"
+        ]
+      }
+    },
+    {
+      "scenario_id": "E18",
+      "order": [
+        "adaptive",
+        "exhaustive"
+      ],
+      "exhaustive": {
+        "probes": 9,
+        "seconds": 10.385660472005839,
+        "fallback_groups": 0,
+        "clusters": 5,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      },
+      "adaptive": {
+        "probes": 5,
+        "seconds": 5.386109637998743,
+        "fallback_groups": 0,
+        "clusters": 5,
+        "exact": true,
+        "top1_hit": true,
+        "layers": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ],
+        "top1": "nat_forward_bypass",
+        "reasons": [
+          "nft_prerouting_dnat_chain_present",
+          "counter_delta_prerouting:+1",
+          "counter_delta_postrouting:+1"
+        ]
+      }
+    }
+  ],
+  "count": 18,
+  "reduction_pct": {
+    "probes": 48.28,
+    "seconds": 44.84,
+    "e14_sec": 49.85
+  },
+  "evidence_ablation": {
+    "matrix": [
+      {
+        "auth_controls": false,
+        "serial_counters": false,
+        "top1": 17,
+        "exact": 16,
+        "incomplete": [
+          "E03",
+          "E06"
+        ]
+      },
+      {
+        "auth_controls": true,
+        "serial_counters": false,
+        "top1": 18,
+        "exact": 17,
+        "incomplete": [
+          "E06"
+        ]
+      },
+      {
+        "auth_controls": false,
+        "serial_counters": true,
+        "top1": 17,
+        "exact": 17,
+        "incomplete": [
+          "E03"
+        ]
+      },
+      {
+        "auth_controls": true,
+        "serial_counters": true,
+        "top1": 18,
+        "exact": 18,
+        "incomplete": []
+      }
+    ],
+    "by_scenario": {
+      "E01": {
+        "00": [
+          "firewall_ipv6_policy"
+        ],
+        "01": [
+          "firewall_ipv6_policy"
+        ],
+        "10": [
+          "firewall_ipv6_policy"
+        ],
+        "11": [
+          "firewall_ipv6_policy"
+        ]
+      },
+      "E02": {
+        "00": [
+          "firewall_ipv4_policy"
+        ],
+        "01": [
+          "firewall_ipv4_policy"
+        ],
+        "10": [
+          "firewall_ipv4_policy"
+        ],
+        "11": [
+          "firewall_ipv4_policy"
+        ]
+      },
+      "E03": {
+        "00": [],
+        "01": [],
+        "10": [
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "reverse_proxy_config"
+        ]
+      },
+      "E04": {
+        "00": [
+          "firewall_rule_order"
+        ],
+        "01": [
+          "firewall_rule_order"
+        ],
+        "10": [
+          "firewall_rule_order"
+        ],
+        "11": [
+          "firewall_rule_order"
+        ]
+      },
+      "E05": {
+        "00": [
+          "service_binding"
+        ],
+        "01": [
+          "service_binding"
+        ],
+        "10": [
+          "service_binding"
+        ],
+        "11": [
+          "service_binding"
+        ]
+      },
+      "E06": {
+        "00": [
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "firewall_ipv6_policy",
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "firewall_ipv6_policy",
+          "reverse_proxy_config"
+        ]
+      },
+      "E07": {
+        "00": [
+          "nat_forward_bypass",
+          "service_binding"
+        ],
+        "01": [
+          "nat_forward_bypass",
+          "service_binding"
+        ],
+        "10": [
+          "nat_forward_bypass",
+          "service_binding"
+        ],
+        "11": [
+          "nat_forward_bypass",
+          "service_binding"
+        ]
+      },
+      "E08": {
+        "00": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ],
+        "01": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ],
+        "10": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ],
+        "11": [
+          "firewall_ipv6_policy",
+          "firewall_rule_order"
+        ]
+      },
+      "E09": {
+        "00": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "firewall_ipv4_policy",
+          "reverse_proxy_config"
+        ]
+      },
+      "E10": {
+        "00": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "nat_forward_bypass",
+          "reverse_proxy_config"
+        ]
+      },
+      "E11": {
+        "00": [
+          "service_binding"
+        ],
+        "01": [
+          "service_binding"
+        ],
+        "10": [
+          "service_binding"
+        ],
+        "11": [
+          "service_binding"
+        ]
+      },
+      "E12": {
+        "00": [
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "reverse_proxy_config"
+        ]
+      },
+      "E13": {
+        "00": [
+          "firewall_ipv4_policy"
+        ],
+        "01": [
+          "firewall_ipv4_policy"
+        ],
+        "10": [
+          "firewall_ipv4_policy"
+        ],
+        "11": [
+          "firewall_ipv4_policy"
+        ]
+      },
+      "E14": {
+        "00": [
+          "firewall_ipv4_policy"
+        ],
+        "01": [
+          "firewall_ipv4_policy"
+        ],
+        "10": [
+          "firewall_ipv4_policy"
+        ],
+        "11": [
+          "firewall_ipv4_policy"
+        ]
+      },
+      "E15": {
+        "00": [
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "reverse_proxy_config"
+        ]
+      },
+      "E16": {
+        "00": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ],
+        "01": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ],
+        "10": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ],
+        "11": [
+          "firewall_ipv4_policy",
+          "service_binding"
+        ]
+      },
+      "E17": {
+        "00": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ],
+        "01": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ],
+        "10": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ],
+        "11": [
+          "firewall_rule_order",
+          "reverse_proxy_config"
+        ]
+      },
+      "E18": {
+        "00": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ],
+        "01": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ],
+        "10": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ],
+        "11": [
+          "firewall_ipv6_policy",
+          "nat_forward_bypass"
+        ]
+      }
+    },
+    "e06_single_counter_drop": {
+      "rule": "origin.input[13]",
+      "case_id": "public_client:direct_ip:ipv6:admin",
+      "with_counter": [
+        "firewall_ipv6_policy",
+        "reverse_proxy_config"
+      ],
+      "without_counter": [
+        "reverse_proxy_config"
+      ]
+    }
+  },
+  "exhaustive": {
+    "probes": 116,
+    "seconds": 124.52937466200092,
+    "avg_sec": 6.918298592333384,
+    "top1": 18,
+    "exact": 18,
+    "top1_accuracy": 1.0,
+    "exact_match": 1.0,
+    "e14_sec": 20.993649828000343,
+    "peak_id": "E14",
+    "peak_sec": 20.993649828000343,
+    "fallback_groups": 0
+  },
+  "adaptive": {
+    "probes": 60,
+    "seconds": 68.68451656698016,
+    "avg_sec": 3.8158064759433423,
+    "top1": 18,
+    "exact": 18,
+    "top1_accuracy": 1.0,
+    "exact_match": 1.0,
+    "e14_sec": 10.52894329999981,
+    "peak_id": "E14",
+    "peak_sec": 10.52894329999981,
+    "fallback_groups": 2
+  }
+}

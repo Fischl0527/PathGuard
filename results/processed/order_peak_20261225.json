@@ -1,0 +1,626 @@
+{
+  "first_pair_run": "order-20261220",
+  "second_pair_run": "order-20261225T020507243227Z",
+  "second_pair_all_40_0_and_zero_diff": false,
+  "second_pair_total_field_diffs": 80,
+  "second_pair_detected_by_run": {
+    "reverse_balanced": {
+      "detected": 40,
+      "controls": 0,
+      "diff_fields": 0
+    },
+    "reverse_short": {
+      "detected": 40,
+      "controls": 0,
+      "diff_fields": 0
+    },
+    "reverse_main": {
+      "detected": 40,
+      "controls": 0,
+      "diff_fields": 0
+    },
+    "forward_main": {
+      "detected": 39,
+      "controls": 0,
+      "diff_fields": 80
+    },
+    "forward_short": {
+      "detected": 40,
+      "controls": 0,
+      "diff_fields": 0
+    },
+    "forward_balanced": {
+      "detected": 40,
+      "controls": 0,
+      "diff_fields": 0
+    }
+  },
+  "forward_main_39_40_audit": {
+    "run": "order-20261225T020507243227Z/forward/main",
+    "detected_faults": 39,
+    "undetected_faults": [
+      "M17"
+    ],
+    "control_false_positives": 0,
+    "total_unknown_rows": 16,
+    "total_diff_rows": 16,
+    "total_diff_fields": 80,
+    "affected_scenarios": {
+      "M17": {
+        "original_trigger_cases": [
+          "authorized_admin:direct_ip:ipv4:admin",
+          "internal_client:direct_ip:ipv4:admin",
+          "public_client:direct_ip:ipv4:admin"
+        ],
+        "remaining_trigger_cases": [],
+        "unknown_cases": [
+          "authorized_admin:direct_ip:ipv4:admin",
+          "authorized_admin:direct_ip:ipv6:public",
+          "authorized_admin:proxy_overlay:ipv4:backend",
+          "authorized_admin:proxy_overlay:ipv4:public",
+          "authorized_admin:proxy_overlay:ipv6:public",
+          "internal_client:direct_ip:ipv4:admin",
+          "internal_client:direct_ip:ipv4:public",
+          "internal_client:direct_ip:ipv6:public",
+          "internal_client:proxy_overlay:ipv4:public",
+          "internal_client:proxy_overlay:ipv6:public",
+          "public_client:direct_ip:ipv4:admin",
+          "public_client:proxy_overlay:ipv4:public",
+          "public_client:proxy_overlay:ipv6:public"
+        ],
+        "detected_in_run": false,
+        "diff_row_count": 13,
+        "diff_field_count": 65
+      },
+      "M32": {
+        "original_trigger_cases": [
+          "internal_client:proxy_overlay:ipv4:admin",
+          "internal_client:proxy_overlay:ipv6:admin",
+          "public_client:proxy_overlay:ipv4:admin",
+          "public_client:proxy_overlay:ipv6:admin"
+        ],
+        "remaining_trigger_cases": [
+          "internal_client:proxy_overlay:ipv4:admin",
+          "internal_client:proxy_overlay:ipv6:admin",
+          "public_client:proxy_overlay:ipv4:admin",
+          "public_client:proxy_overlay:ipv6:admin"
+        ],
+        "unknown_cases": [
+          "authorized_admin:direct_ip:ipv6:public",
+          "internal_client:direct_ip:ipv4:public",
+          "internal_client:direct_ip:ipv6:public"
+        ],
+        "detected_in_run": true,
+        "diff_row_count": 3,
+        "diff_field_count": 15
+      }
+    },
+    "diff_rows": [
+      {
+        "scenario_id": "M17",
+        "case_id": "public_client:direct_ip:ipv4:admin",
+        "was_trigger": true,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "INTENT_LEAK",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 502.34,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-a98fe021",
+        "run_timestamp_utc": "2026-12-25T02:13:24.096Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "public_client:proxy_overlay:ipv4:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 502.01,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-1d5bbeb4",
+        "run_timestamp_utc": "2026-12-25T02:13:24.097Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "public_client:proxy_overlay:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 501.67,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-bfe09b4c",
+        "run_timestamp_utc": "2026-12-25T02:13:24.097Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "internal_client:direct_ip:ipv4:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 589.83,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-7d32f637",
+        "run_timestamp_utc": "2026-12-25T02:13:24.101Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "internal_client:direct_ip:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 587.6,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-17c2561e",
+        "run_timestamp_utc": "2026-12-25T02:13:24.101Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "internal_client:direct_ip:ipv4:admin",
+        "was_trigger": true,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "INTENT_LEAK",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 503.59,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-3e4af015",
+        "run_timestamp_utc": "2026-12-25T02:13:24.102Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "internal_client:proxy_overlay:ipv4:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 502.06,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-4815202d",
+        "run_timestamp_utc": "2026-12-25T02:13:24.103Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "internal_client:proxy_overlay:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 501.82,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-57ae347a",
+        "run_timestamp_utc": "2026-12-25T02:13:24.104Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "authorized_admin:direct_ip:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 585.19,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-4c6a1120",
+        "run_timestamp_utc": "2026-12-25T02:13:24.107Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "authorized_admin:direct_ip:ipv4:admin",
+        "was_trigger": true,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "INTENT_LEAK",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 501.23,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-2dae3688",
+        "run_timestamp_utc": "2026-12-25T02:13:24.108Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "authorized_admin:proxy_overlay:ipv4:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 501.32,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-e26b846c",
+        "run_timestamp_utc": "2026-12-25T02:13:24.109Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "authorized_admin:proxy_overlay:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 500.9,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-aa32a52b",
+        "run_timestamp_utc": "2026-12-25T02:13:24.110Z"
+      },
+      {
+        "scenario_id": "M17",
+        "case_id": "authorized_admin:proxy_overlay:ipv4:backend",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 500.8,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M17-r1-22d1d75b",
+        "run_timestamp_utc": "2026-12-25T02:13:24.110Z"
+      },
+      {
+        "scenario_id": "M32",
+        "case_id": "internal_client:direct_ip:ipv4:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 503.09,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M32-r1-b2539724",
+        "run_timestamp_utc": "2026-12-25T02:13:00.362Z"
+      },
+      {
+        "scenario_id": "M32",
+        "case_id": "internal_client:direct_ip:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 502.65,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M32-r1-dc2d766a",
+        "run_timestamp_utc": "2026-12-25T02:13:00.363Z"
+      },
+      {
+        "scenario_id": "M32",
+        "case_id": "authorized_admin:direct_ip:ipv6:public",
+        "was_trigger": false,
+        "ref_observed": "ALLOW",
+        "ref_http_status": 200,
+        "ref_diff_status": "CONFORMANT",
+        "run_observed": "UNKNOWN",
+        "run_tcp_status": "timeout",
+        "run_http_status": null,
+        "run_diff_status": "OBSERVATION_UNKNOWN",
+        "run_server_log_hit": true,
+        "run_duration_ms": 504.82,
+        "run_error_class": "tcp_timeout_unconfirmed",
+        "run_request_id": "pg-M32-r1-75e3d8b0",
+        "run_timestamp_utc": "2026-12-25T02:13:00.368Z"
+      }
+    ]
+  },
+  "pair1_20261220": {
+    "main": {
+      "forward_elapsed_sec": 140.45,
+      "reverse_elapsed_sec": 140.3,
+      "mean_elapsed_sec": 140.38,
+      "forward_probe_wall_sec": 65.39,
+      "reverse_probe_wall_sec": 66.5,
+      "mean_probe_wall_sec": 65.94
+    },
+    "short": {
+      "forward_elapsed_sec": 141.23,
+      "reverse_elapsed_sec": 143.32,
+      "mean_elapsed_sec": 142.27,
+      "forward_probe_wall_sec": 67.3,
+      "reverse_probe_wall_sec": 68.82,
+      "mean_probe_wall_sec": 68.06
+    },
+    "balanced": {
+      "forward_elapsed_sec": 126.44,
+      "reverse_elapsed_sec": 116.89,
+      "mean_elapsed_sec": 121.66,
+      "forward_probe_wall_sec": 51.71,
+      "reverse_probe_wall_sec": 48.72,
+      "mean_probe_wall_sec": 50.22
+    },
+    "saving_pct_mean": {
+      "balanced_vs_main_elapsed": 13.34,
+      "balanced_vs_short_elapsed": 14.49,
+      "balanced_vs_main_probe_wall": 23.84,
+      "balanced_vs_short_probe_wall": 26.21
+    }
+  },
+  "pair2_20261225": {
+    "main": {
+      "forward_elapsed_sec": 140.19,
+      "reverse_elapsed_sec": 146.29,
+      "mean_elapsed_sec": 143.24,
+      "forward_probe_wall_sec": 66.25,
+      "reverse_probe_wall_sec": 69.78,
+      "mean_probe_wall_sec": 68.02
+    },
+    "short": {
+      "forward_elapsed_sec": 141.44,
+      "reverse_elapsed_sec": 140.43,
+      "mean_elapsed_sec": 140.94,
+      "forward_probe_wall_sec": 68.02,
+      "reverse_probe_wall_sec": 66.39,
+      "mean_probe_wall_sec": 67.21
+    },
+    "balanced": {
+      "forward_elapsed_sec": 123.37,
+      "reverse_elapsed_sec": 125.65,
+      "mean_elapsed_sec": 124.51,
+      "forward_probe_wall_sec": 49.12,
+      "reverse_probe_wall_sec": 51.06,
+      "mean_probe_wall_sec": 50.09
+    },
+    "saving_pct_mean": {
+      "balanced_vs_main_elapsed": 13.08,
+      "balanced_vs_short_elapsed": 11.66,
+      "balanced_vs_main_probe_wall": 26.36,
+      "balanced_vs_short_probe_wall": 25.47
+    }
+  },
+  "combined_2pairs_4runs_each": {
+    "main": {
+      "n_runs": 4,
+      "elapsed_sec_runs": [
+        140.45,
+        140.3,
+        140.19,
+        146.29
+      ],
+      "elapsed_sec_mean": 141.81,
+      "elapsed_sec_min": 140.19,
+      "elapsed_sec_max": 146.29,
+      "probe_wall_sec_runs": [
+        65.39,
+        66.5,
+        66.25,
+        69.78
+      ],
+      "probe_wall_sec_mean": 66.98,
+      "probe_wall_sec_min": 65.39,
+      "probe_wall_sec_max": 69.78
+    },
+    "short": {
+      "n_runs": 4,
+      "elapsed_sec_runs": [
+        141.23,
+        143.32,
+        141.44,
+        140.43
+      ],
+      "elapsed_sec_mean": 141.6,
+      "elapsed_sec_min": 140.43,
+      "elapsed_sec_max": 143.32,
+      "probe_wall_sec_runs": [
+        67.3,
+        68.82,
+        68.02,
+        66.39
+      ],
+      "probe_wall_sec_mean": 67.63,
+      "probe_wall_sec_min": 66.39,
+      "probe_wall_sec_max": 68.82
+    },
+    "balanced": {
+      "n_runs": 4,
+      "elapsed_sec_runs": [
+        126.44,
+        116.89,
+        123.37,
+        125.65
+      ],
+      "elapsed_sec_mean": 123.09,
+      "elapsed_sec_min": 116.89,
+      "elapsed_sec_max": 126.44,
+      "probe_wall_sec_runs": [
+        51.71,
+        48.72,
+        49.12,
+        51.06
+      ],
+      "probe_wall_sec_mean": 50.16,
+      "probe_wall_sec_min": 48.72,
+      "probe_wall_sec_max": 51.71
+    },
+    "saving_pct_4run_mean": {
+      "balanced_vs_main_elapsed": 13.2,
+      "balanced_vs_short_elapsed": 13.07,
+      "balanced_vs_main_probe_wall": 25.11,
+      "balanced_vs_short_probe_wall": 25.83
+    }
+  },
+  "continuous_docker_stats": {
+    "source_file": "results/raw/order-20261225T020507243227Z/docker_stats_2s.tsv",
+    "configured_sleep_sec": 2,
+    "observed_elapsed_sec": 819.0,
+    "observed_median_gap_sec": 4.0,
+    "observed_mean_gap_sec": 4.0545,
+    "gap_histogram_sec": {
+      "4.0": 191,
+      "5.0": 11
+    },
+    "raw_lines": 1218,
+    "complete_6container_snapshots": 203,
+    "time_span_utc": [
+      "2026-12-25T02:05:07Z",
+      "2026-12-25T02:18:46Z"
+    ],
+    "combined_6containers": {
+      "mem_mib": {
+        "min": 68.69,
+        "median": 86.28,
+        "p95": 105.56,
+        "max": 107.78,
+        "peak_timestamp_utc": "2026-12-25T02:13:30Z"
+      },
+      "cpu_pct": {
+        "median": 41.86,
+        "p95": 56.97,
+        "max": 70.91,
+        "peak_timestamp_utc": "2026-12-25T02:14:47Z"
+      }
+    },
+    "containers": {
+      "pg-client-adm": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 0.62,
+          "median": 0.62,
+          "p95": 10.02,
+          "max": 10.27
+        },
+        "cpu_pct": {
+          "median": 3.31,
+          "p95": 16.36,
+          "max": 23.5
+        }
+      },
+      "pg-client-int": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 0.62,
+          "median": 0.64,
+          "p95": 10.04,
+          "max": 10.1
+        },
+        "cpu_pct": {
+          "median": 3.69,
+          "p95": 15.06,
+          "max": 22.54
+        }
+      },
+      "pg-client-pub": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 0.62,
+          "median": 0.63,
+          "p95": 10.14,
+          "max": 10.5
+        },
+        "cpu_pct": {
+          "median": 3.2,
+          "p95": 11.78,
+          "max": 21.65
+        }
+      },
+      "pg-edge": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 1.95,
+          "median": 3.34,
+          "p95": 4.76,
+          "max": 5.18
+        },
+        "cpu_pct": {
+          "median": 8.58,
+          "p95": 26.67,
+          "max": 33.59
+        }
+      },
+      "pg-origin": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 26.83,
+          "median": 35.52,
+          "p95": 37.08,
+          "max": 38.61
+        },
+        "cpu_pct": {
+          "median": 10.18,
+          "p95": 24.84,
+          "max": 46.78
+        }
+      },
+      "pg-workbench": {
+        "samples": 203,
+        "mem_mib": {
+          "min": 36.61,
+          "median": 36.61,
+          "p95": 36.61,
+          "max": 36.61
+        },
+        "cpu_pct": {
+          "median": 0.17,
+          "p95": 0.23,
+          "max": 0.26
+        }
+      }
+    }
+  }
+}

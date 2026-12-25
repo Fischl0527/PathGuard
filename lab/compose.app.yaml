@@ -1,0 +1,28 @@
+name: pathguard-app
+
+services:
+  pg-workbench:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile.app
+    image: pathguard-app:local
+    container_name: pg-workbench
+    hostname: pg-workbench
+    ports:
+      - "127.0.0.1:8001:8001"
+    volumes:
+      - ../results:/app/results:ro
+      - ../config/intent.yaml:/app/config/intent.yaml:ro
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    cpus: 0.5
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "workbench"
+    restart: "no"

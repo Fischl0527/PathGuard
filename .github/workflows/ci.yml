@@ -1,0 +1,30 @@
+name: PathGuard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: |
+          python -m pip install '.[web,analysis,dev]'
+          npm ci --prefix frontend
+      - name: Check privacy, tests, CLI, offline archives and Vue build
+        run: python scripts/verify_all.py

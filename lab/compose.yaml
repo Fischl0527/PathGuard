@@ -1,0 +1,85 @@
+name: pathguard-lab
+
+services:
+  pg-edge:
+    build:
+      context: .
+      dockerfile: Dockerfile.node
+    image: pathguard-node:local
+    container_name: pg-edge
+    hostname: pg-edge
+    network_mode: none
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["sleep", "infinity"]
+    mem_limit: 192m
+    cpus: 0.5
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "edge"
+    restart: "no"
+
+  pg-origin:
+    image: pathguard-node:local
+    container_name: pg-origin
+    hostname: pg-origin
+    network_mode: none
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["sleep", "infinity"]
+    mem_limit: 192m
+    cpus: 0.5
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "origin"
+    restart: "no"
+
+  pg-client-pub:
+    image: pathguard-node:local
+    container_name: pg-client-pub
+    hostname: pg-client-pub
+    network_mode: none
+    cap_drop:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["sleep", "infinity"]
+    mem_limit: 96m
+    cpus: 0.25
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "client"
+    restart: "no"
+
+  pg-client-int:
+    image: pathguard-node:local
+    container_name: pg-client-int
+    hostname: pg-client-int
+    network_mode: none
+    cap_drop:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["sleep", "infinity"]
+    mem_limit: 96m
+    cpus: 0.25
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "client"
+    restart: "no"
+
+  pg-client-adm:
+    image: pathguard-node:local
+    container_name: pg-client-adm
+    hostname: pg-client-adm
+    network_mode: none
+    cap_drop:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["sleep", "infinity"]
+    mem_limit: 96m
+    cpus: 0.25
+    labels:
+      pathguard.lab: "true"
+      pathguard.role: "client"
+    restart: "no"
